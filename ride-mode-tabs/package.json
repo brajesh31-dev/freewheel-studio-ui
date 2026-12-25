@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-ride-mode-tabs",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Switch actual sample commute, road and gravel workspace panels.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "ride-mode-tabs"
+  },
+  "exports": {
+    ".": "./ride-mode-tabs.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "ride-mode-tabs.js",
+    "ride-mode-tabs.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
