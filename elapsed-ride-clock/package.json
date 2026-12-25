@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-elapsed-ride-clock",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Run and pause a genuine local stopwatch and capture a split.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "elapsed-ride-clock"
+  },
+  "exports": {
+    ".": "./elapsed-ride-clock.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "elapsed-ride-clock.js",
+    "elapsed-ride-clock.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
