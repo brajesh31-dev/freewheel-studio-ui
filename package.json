@@ -7,12 +7,24 @@
   "exports": {
     "./cadence-gauge": "./cadence-gauge/cadence-gauge.js",
     "./gear-ratio-selector": "./gear-ratio-selector/gear-ratio-selector.js",
-    "./workshop-nav": "./workshop-nav/workshop-nav.js"
+    "./workshop-nav": "./workshop-nav/workshop-nav.js",
+    "./speed-display-converter": "./speed-display-converter/speed-display-converter.js",
+    "./ride-distance-dial": "./ride-distance-dial/ride-distance-dial.js",
+    "./elapsed-ride-clock": "./elapsed-ride-clock/elapsed-ride-clock.js",
+    "./ride-timer-split": "./ride-timer-split/ride-timer-split.js",
+    "./lap-counter": "./lap-counter/lap-counter.js",
+    "./lap-timing-review": "./lap-timing-review/lap-timing-review.js"
   },
   "files": [
     "cadence-gauge",
     "gear-ratio-selector",
     "workshop-nav",
+    "speed-display-converter",
+    "ride-distance-dial",
+    "elapsed-ride-clock",
+    "ride-timer-split",
+    "lap-counter",
+    "lap-timing-review",
     "README.md",
     "LICENSE",
     "NOTICE.md",
