@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-distance-progress-ring",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Track completed distance against an editable local target.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "distance-progress-ring"
+  },
+  "exports": {
+    ".": "./distance-progress-ring.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "distance-progress-ring.js",
+    "distance-progress-ring.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
