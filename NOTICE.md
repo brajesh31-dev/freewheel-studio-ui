@@ -1,0 +1,1 @@
+Original generated and hand-integrated cycling-workshop artwork. Original component code is MIT licensed. No third-party photographs, brand logos, protected music, or character assets. Optional contact effects are non-musical and muted until selected. No safety-critical bicycle specifications or recommendations are supplied.
