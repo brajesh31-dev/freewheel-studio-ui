@@ -11,3 +11,9 @@
 | 7 | [Ride Timer Split](../ride-timer-split/) | COCKPIT | Run two real consecutive local countdown intervals. |
 | 8 | [Lap Counter](../lap-counter/) | COCKPIT | Record and undo actual lap tally changes. |
 | 9 | [Lap Timing Review](../lap-timing-review/) | COCKPIT | Enter lap times and calculate exact best and mean. |
+| 10 | [Average Pace Calculator](../average-pace-calculator/) | COCKPIT | Calculate pace and average speed from local distance/time inputs. |
+| 11 | [Distance Progress Ring](../distance-progress-ring/) | COCKPIT | Track completed distance against an editable local target. |
+| 12 | [Ride Mode Tabs](../ride-mode-tabs/) | COCKPIT | Switch actual sample commute, road and gravel workspace panels. |
+| 13 | [Trip Odometer](../trip-odometer/) | COCKPIT | Accumulate a real simulated trip and lifetime total. |
+| 14 | [Trip Reset Dialog](../trip-reset-dialog/) | COCKPIT | Confirm or cancel clearing a local trip reading. |
+| 15 | [Digital Speed Stepper](../digital-speed-stepper/) | COCKPIT | Set a bounded simulated speed with selectable increments. |
