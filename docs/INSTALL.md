@@ -13,5 +13,11 @@ After release, configure the @brajesh31-dev scope to use https://npm.pkg.github.
 | Ride Timer Split | npm install @brajesh31-dev/freewheel-ride-timer-split |
 | Lap Counter | npm install @brajesh31-dev/freewheel-lap-counter |
 | Lap Timing Review | npm install @brajesh31-dev/freewheel-lap-timing-review |
+| Average Pace Calculator | npm install @brajesh31-dev/freewheel-average-pace-calculator |
+| Distance Progress Ring | npm install @brajesh31-dev/freewheel-distance-progress-ring |
+| Ride Mode Tabs | npm install @brajesh31-dev/freewheel-ride-mode-tabs |
+| Trip Odometer | npm install @brajesh31-dev/freewheel-trip-odometer |
+| Trip Reset Dialog | npm install @brajesh31-dev/freewheel-trip-reset-dialog |
+| Digital Speed Stepper | npm install @brajesh31-dev/freewheel-digital-speed-stepper |
 
 Umbrella: npm install @brajesh31-dev/freewheel-studio-ui
