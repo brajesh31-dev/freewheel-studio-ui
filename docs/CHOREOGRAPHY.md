@@ -11,3 +11,9 @@
 | Ride Timer Split | Two-window stopwatch, yellow selector paddle and rubber grip | Selector changes between intervals as a true countdown progresses. |
 | Lap Counter | Mechanical tally counter, miniature track and reset knob | Real count moves the mechanical reset knob and digit window. |
 | Lap Timing Review | Velodrome bicycle photo, lap-record card and stopwatch | Row list and best-time highlighting reflect actual recorded times. |
+| Average Pace Calculator | Original park-path cycling photograph, computer and selector lever | Computer and lever follow the calculated pace and speed. |
+| Distance Progress Ring | Original wheel, metal ring and distance marker tab | Safety-yellow progress arc represents the real calculated percentage. |
+| Ride Mode Tabs | Three original side-profile cycling illustrations | Selected tab highlights corresponding bicycle and visible panel. |
+| Trip Odometer | Original twin-window trip meter, wheel hub and mechanical control button | Actual stored distance drives both odometer windows and hub movement. |
+| Trip Reset Dialog | Original trip monitor, yellow hinged cap and reset button | Cap opening indicates confirmation mode and display resets only after approval. |
+| Digital Speed Stepper | LCD bicycle computer, industrial increment rocker and metal wheel | LCD digits and metallic wheel reflect the exact speed selection. |
