@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-cadence-gauge",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Set a real cadence value using an analog dial, range or stepper.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "cadence-gauge"
+  },
+  "exports": {
+    ".": "./cadence-gauge.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "cadence-gauge.js",
+    "cadence-gauge.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
