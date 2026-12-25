@@ -16,6 +16,49 @@ export const ITEMS=[
     "slug": "workshop-nav",
     "title": "Workshop Nav",
     "category": "COCKPIT",
-    "description": "A responsive workshop navigation control with genuine active section state."
+    "description": "A responsive workshop navigation control with genuine active section state.",
+    "version": 2
+  },
+  {
+    "slug": "speed-display-converter",
+    "title": "Speed Display Converter",
+    "category": "COCKPIT",
+    "description": "Convert a canonical local speed between display units.",
+    "version": 1
+  },
+  {
+    "slug": "ride-distance-dial",
+    "title": "Ride Distance Dial",
+    "category": "COCKPIT",
+    "description": "Choose a real ride distance with a mechanical trip-meter preview.",
+    "version": 1
+  },
+  {
+    "slug": "elapsed-ride-clock",
+    "title": "Elapsed Ride Clock",
+    "category": "COCKPIT",
+    "description": "Run and pause a genuine local stopwatch and capture a split.",
+    "version": 1
+  },
+  {
+    "slug": "ride-timer-split",
+    "title": "Ride Timer Split",
+    "category": "COCKPIT",
+    "description": "Run two real consecutive local countdown intervals.",
+    "version": 1
+  },
+  {
+    "slug": "lap-counter",
+    "title": "Lap Counter",
+    "category": "COCKPIT",
+    "description": "Record and undo actual lap tally changes.",
+    "version": 1
+  },
+  {
+    "slug": "lap-timing-review",
+    "title": "Lap Timing Review",
+    "category": "COCKPIT",
+    "description": "Enter lap times and calculate exact best and mean.",
+    "version": 1
   }
 ];
