@@ -60,5 +60,47 @@ export const ITEMS=[
     "category": "COCKPIT",
     "description": "Enter lap times and calculate exact best and mean.",
     "version": 1
+  },
+  {
+    "slug": "average-pace-calculator",
+    "title": "Average Pace Calculator",
+    "category": "COCKPIT",
+    "description": "Calculate pace and average speed from local distance/time inputs.",
+    "version": 1
+  },
+  {
+    "slug": "distance-progress-ring",
+    "title": "Distance Progress Ring",
+    "category": "COCKPIT",
+    "description": "Track completed distance against an editable local target.",
+    "version": 1
+  },
+  {
+    "slug": "ride-mode-tabs",
+    "title": "Ride Mode Tabs",
+    "category": "COCKPIT",
+    "description": "Switch actual sample commute, road and gravel workspace panels.",
+    "version": 1
+  },
+  {
+    "slug": "trip-odometer",
+    "title": "Trip Odometer",
+    "category": "COCKPIT",
+    "description": "Accumulate a real simulated trip and lifetime total.",
+    "version": 1
+  },
+  {
+    "slug": "trip-reset-dialog",
+    "title": "Trip Reset Dialog",
+    "category": "COCKPIT",
+    "description": "Confirm or cancel clearing a local trip reading.",
+    "version": 1
+  },
+  {
+    "slug": "digital-speed-stepper",
+    "title": "Digital Speed Stepper",
+    "category": "COCKPIT",
+    "description": "Set a bounded simulated speed with selectable increments.",
+    "version": 1
   }
 ];
