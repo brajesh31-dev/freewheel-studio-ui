@@ -1,0 +1,2 @@
+# Accessibility
+Native labeled inputs, buttons and alternative keyboard interactions are central to the controls. Use the visible focus style, native reset and disabled semantics. Respect reduced motion when animations are nonessential; original optional non-musical sound is silent until enabled. The gallery provides keyboard accessible search, filtering and pagination. Browser verification covers 930, 390 and 320 CSS pixels, each with and without motion reduction.
