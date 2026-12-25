@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-lap-counter",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Record and undo actual lap tally changes.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "lap-counter"
+  },
+  "exports": {
+    ".": "./lap-counter.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "lap-counter.js",
+    "lap-counter.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
