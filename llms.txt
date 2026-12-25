@@ -1,0 +1,2 @@
+# Freewheel Studio UI
+Native web components inspired by cycling-workshop mechanisms. Every component owns real state, native form serialization where applicable and original local WebP layers. The gallery mounts interactive components in pages. Docs: docs/CATALOG.md, docs/CHOREOGRAPHY.md, docs/INSTALL.md, docs/ROADMAP.md. All measurements and configurations are illustrative UI data, not bicycle safety or training guidance.
