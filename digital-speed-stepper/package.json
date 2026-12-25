@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-digital-speed-stepper",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Set a bounded simulated speed with selectable increments.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "digital-speed-stepper"
+  },
+  "exports": {
+    ".": "./digital-speed-stepper.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "digital-speed-stepper.js",
+    "digital-speed-stepper.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
