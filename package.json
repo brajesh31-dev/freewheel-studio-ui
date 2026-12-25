@@ -13,7 +13,13 @@
     "./elapsed-ride-clock": "./elapsed-ride-clock/elapsed-ride-clock.js",
     "./ride-timer-split": "./ride-timer-split/ride-timer-split.js",
     "./lap-counter": "./lap-counter/lap-counter.js",
-    "./lap-timing-review": "./lap-timing-review/lap-timing-review.js"
+    "./lap-timing-review": "./lap-timing-review/lap-timing-review.js",
+    "./average-pace-calculator": "./average-pace-calculator/average-pace-calculator.js",
+    "./distance-progress-ring": "./distance-progress-ring/distance-progress-ring.js",
+    "./ride-mode-tabs": "./ride-mode-tabs/ride-mode-tabs.js",
+    "./trip-odometer": "./trip-odometer/trip-odometer.js",
+    "./trip-reset-dialog": "./trip-reset-dialog/trip-reset-dialog.js",
+    "./digital-speed-stepper": "./digital-speed-stepper/digital-speed-stepper.js"
   },
   "files": [
     "cadence-gauge",
@@ -25,6 +31,12 @@
     "ride-timer-split",
     "lap-counter",
     "lap-timing-review",
+    "average-pace-calculator",
+    "distance-progress-ring",
+    "ride-mode-tabs",
+    "trip-odometer",
+    "trip-reset-dialog",
+    "digital-speed-stepper",
     "README.md",
     "LICENSE",
     "NOTICE.md",
