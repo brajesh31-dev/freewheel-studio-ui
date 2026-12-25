@@ -7,5 +7,11 @@ After release, configure the @brajesh31-dev scope to use https://npm.pkg.github.
 | Cadence Gauge | npm install @brajesh31-dev/freewheel-cadence-gauge |
 | Gear Ratio Selector | npm install @brajesh31-dev/freewheel-gear-ratio-selector |
 | Workshop Nav | npm install @brajesh31-dev/freewheel-workshop-nav |
+| Speed Display Converter | npm install @brajesh31-dev/freewheel-speed-display-converter |
+| Ride Distance Dial | npm install @brajesh31-dev/freewheel-ride-distance-dial |
+| Elapsed Ride Clock | npm install @brajesh31-dev/freewheel-elapsed-ride-clock |
+| Ride Timer Split | npm install @brajesh31-dev/freewheel-ride-timer-split |
+| Lap Counter | npm install @brajesh31-dev/freewheel-lap-counter |
+| Lap Timing Review | npm install @brajesh31-dev/freewheel-lap-timing-review |
 
 Umbrella: npm install @brajesh31-dev/freewheel-studio-ui
