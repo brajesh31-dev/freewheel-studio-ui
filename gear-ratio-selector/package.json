@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-gear-ratio-selector",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Calculate the theoretical ratio of selected front and rear teeth.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "gear-ratio-selector"
+  },
+  "exports": {
+    ".": "./gear-ratio-selector.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "gear-ratio-selector.js",
+    "gear-ratio-selector.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
