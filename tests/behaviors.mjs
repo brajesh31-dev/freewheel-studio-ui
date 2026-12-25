@@ -30,5 +30,23 @@ export const behaviors={
  },
  'lap-timing-review':async(p,c)=>{
  await c.getByRole('spinbutton',{name:'New lap time (s)'}).fill('58');await c.getByRole('button',{name:'Add time'}).click();assert.deepEqual(await c.evaluate(e=>e.value),{times:[62,59.5,61,58],best:58,average:60.125});await c.getByRole('button',{name:'Remove last'}).click();assert.deepEqual(await c.evaluate(e=>e.value.times),[62,59.5,61])
+ },
+'average-pace-calculator':async(p,c)=>{
+ await c.getByRole('spinbutton',{name:'Distance (km)'}).fill('25');await c.getByRole('spinbutton',{name:'Distance (km)'}).press('Tab');await c.getByRole('spinbutton',{name:'Elapsed time (minutes)'}).fill('90');await c.getByRole('spinbutton',{name:'Elapsed time (minutes)'}).press('Tab');assert.deepEqual(await c.evaluate(e=>e.value),{distanceKm:25,minutes:90,paceMinutesPerKm:3.6,speedKmh:16.6667})
+ },
+ 'distance-progress-ring':async(p,c)=>{
+ await c.getByRole('spinbutton',{name:'Distance target (km)'}).fill('80');await c.getByRole('spinbutton',{name:'Distance target (km)'}).press('Tab');assert.deepEqual(await c.evaluate(e=>e.value),{target:80,completed:20,percent:25});await c.getByRole('button',{name:'Mark goal complete'}).click();assert.equal(await c.evaluate(e=>e.value.percent),100);await c.getByRole('button',{name:'Reset 20 / 50'}).click();assert.equal(await c.evaluate(e=>e.value.percent),40)
+ },
+ 'ride-mode-tabs':async(p,c)=>{
+ await c.getByRole('tab',{name:'Commute'}).press('ArrowRight');assert.equal(await c.evaluate(e=>e.value),'road');await c.getByRole('tab',{name:'Road'}).press('End');assert.equal(await c.evaluate(e=>e.value),'gravel');assert.ok(await c.getByRole('tabpanel',{name:'Gravel'}).isVisible())
+ },
+'trip-odometer':async(p,c)=>{
+  await c.getByRole('button',{name:'Record distance'}).click();assert.deepEqual(await c.evaluate(e=>e.value),{lifetime:1205,trip:5});await c.getByRole('button',{name:'Clear trip only'}).click();assert.deepEqual(await c.evaluate(e=>e.value),{lifetime:1205,trip:0});await c.getByRole('button',{name:'Undo last entry'}).click();assert.deepEqual(await c.evaluate(e=>e.value),{lifetime:1205,trip:5})
+ },
+ 'trip-reset-dialog':async(p,c)=>{
+ await c.getByRole('button',{name:'Reset trip…'}).click();await c.getByRole('button',{name:'Cancel'}).click();assert.equal(await c.evaluate(e=>e.value),84.5);await c.getByRole('button',{name:'Reset trip…'}).click();await c.getByRole('button',{name:'Confirm reset'}).click();assert.equal(await c.evaluate(e=>e.value),0);await c.getByRole('button',{name:'Undo reset'}).click();assert.equal(await c.evaluate(e=>e.value),84.5)
+ },
+ 'digital-speed-stepper':async(p,c)=>{
+ await c.getByRole('combobox',{name:'Increment size'}).selectOption('10');await c.getByRole('button',{name:'Increase speed'}).click();assert.equal(await c.evaluate(e=>e.value),30);await c.getByRole('spinbutton',{name:'Displayed speed (km/h)'}).fill('119');await c.getByRole('spinbutton').press('Tab');await c.getByRole('button',{name:'Increase speed'}).click();assert.equal(await c.evaluate(e=>e.value),120);assert.ok(await c.getByRole('button',{name:'Increase speed'}).isDisabled())
  }
 };
