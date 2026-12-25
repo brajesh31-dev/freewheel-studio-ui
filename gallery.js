@@ -1,4 +1,4 @@
-import {ITEMS,TARGET} from './gallery-data.js?v=9qa';
+import {ITEMS,TARGET} from './gallery-data.js?v=15qa';
 const PAGE=18,root=document.querySelector('#controls'),search=document.querySelector('#search'),category=document.querySelector('#category'),status=document.querySelector('#results'),pageLabel=document.querySelector('#page-label'),prev=document.querySelector('#prev'),next=document.querySelector('#next');let page=0,epoch=0;const cards=new Map();
 document.querySelector('#progress').textContent=ITEMS.length;document.querySelector('#total-label').textContent=ITEMS.length+' components · '+TARGET+' target';
 for(const name of [...new Set(ITEMS.map(x=>x.category))]){let o=document.createElement('option');o.value=name;o.textContent=name;category.append(o)}
