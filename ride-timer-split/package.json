@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-ride-timer-split",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Run two real consecutive local countdown intervals.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "ride-timer-split"
+  },
+  "exports": {
+    ".": "./ride-timer-split.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "ride-timer-split.js",
+    "ride-timer-split.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
