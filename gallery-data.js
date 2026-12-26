@@ -367,7 +367,7 @@ export const ITEMS=[
     "title": "Drive Type Toggle",
     "category": "DRIVETRAIN",
     "description": "Select a sample chain or belt drive category.",
-    "version": 1
+    "version": 2
   },
   {
     "slug": "sprocket-photo-compare",
