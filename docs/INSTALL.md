@@ -43,5 +43,20 @@ After release, configure the @brajesh31-dev scope to use https://npm.pkg.github.
 | Gear Jump Comparison | npm install @brajesh31-dev/freewheel-gear-jump-comparison |
 | Cadence-Speed Calculator | npm install @brajesh31-dev/freewheel-cadence-speed-calculator |
 | Chainring Inventory | npm install @brajesh31-dev/freewheel-chainring-inventory |
+| Cassette Inventory | npm install @brajesh31-dev/freewheel-cassette-inventory |
+| Ratio Bookmark | npm install @brajesh31-dev/freewheel-ratio-bookmark |
+| Transmission Configuration | npm install @brajesh31-dev/freewheel-transmission-configuration |
+| Front Ring Stepper | npm install @brajesh31-dev/freewheel-front-ring-stepper |
+| Rear Cog Stepper | npm install @brajesh31-dev/freewheel-rear-cog-stepper |
+| Gear Sequence Editor | npm install @brajesh31-dev/freewheel-gear-sequence-editor |
+| Gear Preset Select | npm install @brajesh31-dev/freewheel-gear-preset-select |
+| Gear Preset Name | npm install @brajesh31-dev/freewheel-gear-preset-name |
+| Gear Preset Review | npm install @brajesh31-dev/freewheel-gear-preset-review |
+| Gear Ratio Export | npm install @brajesh31-dev/freewheel-gear-ratio-export |
+| Crank Length Metadata | npm install @brajesh31-dev/freewheel-crank-length-metadata |
+| Pedal Type Picker | npm install @brajesh31-dev/freewheel-pedal-type-picker |
+| Drivetrain Label | npm install @brajesh31-dev/freewheel-drivetrain-label |
+| Drive Type Toggle | npm install @brajesh31-dev/freewheel-drive-type-toggle |
+| Sprocket Photo Compare | npm install @brajesh31-dev/freewheel-sprocket-photo-compare |
 
 Umbrella: npm install @brajesh31-dev/freewheel-studio-ui
