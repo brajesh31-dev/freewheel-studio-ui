@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-tire-width-metadata",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Store a sample recorded tire width and measurement source.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "tire-width-metadata"
+  },
+  "exports": {
+    ".": "./tire-width-metadata.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "tire-width-metadata.js",
+    "tire-width-metadata.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
