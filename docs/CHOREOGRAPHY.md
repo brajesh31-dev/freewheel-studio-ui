@@ -41,3 +41,18 @@
 | Gear Jump Comparison | Original sprocket stack, graduated enamel dial, yellow hinged arrow | The gauge indicator swings with the exact percentage change. |
 | Cadence-Speed Calculator | Original crank, cycling computer and road wheel | Wheel and crank respond to values and the LCD shows the derived speed. |
 | Chainring Inventory | Original perforated workshop board, silver ring and label plate | Inventory rings appear on the board and reflect actual distinct entries. |
+| Cassette Inventory | Original cobalt organizer, silver cassette and yellow inventory tag | Cassettes lift from the rack when stock allocation is nonzero. |
+| Ratio Bookmark | Original steel tag folio, miniature sprocket charm and enamel clip | Saved pairs appear on paper cards and clip changes position. |
+| Transmission Configuration | Original mounted display assembly, cobalt front ring and silver rear stack | The assembly fades while detached front and rear parts slide apart. |
+| Front Ring Stepper | Original cobalt chainring, knurled axle cap and mechanical rocker | Ring rotates with absolute tooth count and display reflects exact value. |
+| Rear Cog Stepper | Original silver cassette, black cog and yellow thumbwheel | Cog and thumbwheel change size and angle in response to selection. |
+| Gear Sequence Editor | Original steel rail, cobalt cog and white positioning tab | Each gear preview changes scale and label with its ordered slot. |
+| Gear Preset Select | Original steel card index, cobalt enamel tag and chainring emblem | The active preset tag lifts out of the index. |
+| Gear Preset Name | Original blank nameplate, mechanical yellow stamp and sprocket charm | Text appears on the nameplate, stamp moves between draft and saved state. |
+| Gear Preset Review | Original open workshop case with sprocket recesses and two separate rings | Draft parts lift from the case until the pair is applied. |
+| Gear Ratio Export | Original label printer, steel seal and cobalt document tray | The ticket emerges when a real file is generated. |
+| Crank Length Metadata | Original crank arm, silver caliper and yellow catalog tag | The visual crank changes size and tag displays the exact chosen unit. |
+| Pedal Type Picker | Three distinct original pedal photographs | The selected pedal lifts from its tile; the radio is the form source of truth. |
+| Drivetrain Label | Original enamel blank plate, chainring charm and yellow strap | The label changes text and status color while the strap reacts to reserved state. |
+| Drive Type Toggle | Original chain loop, toothed belt and cobalt lever | The chain and belt exchange with reversible opacity and position movement. |
+| Sprocket Photo Compare | Two original detailed sprocket images and cobalt inspection frame | The split reveals genuine portions of both photographs. |
