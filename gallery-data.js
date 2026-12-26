@@ -375,5 +375,152 @@ export const ITEMS=[
     "category": "DRIVETRAIN",
     "description": "Compare two different original sprocket photographs.",
     "version": 1
+  },
+  {
+    "slug": "gear-assembly-tabs",
+    "title": "Gear Assembly Tabs",
+    "category": "DRIVETRAIN",
+    "description": "Switch between three original drivetrain part photographs.",
+    "version": 1
+  },
+  {
+    "slug": "chain-wear-record",
+    "title": "Chain Wear Record",
+    "category": "DRIVETRAIN",
+    "description": "Record user-entered example observations without interpreting them.",
+    "version": 1
+  },
+  {
+    "slug": "chain-length-record",
+    "title": "Chain Length Record",
+    "category": "DRIVETRAIN",
+    "description": "Store a sample chain link count and record label.",
+    "version": 1
+  },
+  {
+    "slug": "lubrication-log",
+    "title": "Lubrication Log",
+    "category": "DRIVETRAIN",
+    "description": "Record a dated sample historical entry.",
+    "version": 1
+  },
+  {
+    "slug": "drivetrain-service-history",
+    "title": "Drivetrain Service History",
+    "category": "DRIVETRAIN",
+    "description": "Browse and select from fictional local historical records.",
+    "version": 1
+  },
+  {
+    "slug": "gear-notes-annotation",
+    "title": "Gear Notes Annotation",
+    "category": "DRIVETRAIN",
+    "description": "Attach local notes to selectable photo markers.",
+    "version": 1
+  },
+  {
+    "slug": "wheel-diameter-selector",
+    "title": "Wheel Diameter Selector",
+    "category": "WHEEL",
+    "description": "Choose an illustrative catalog rim diameter.",
+    "version": 1
+  },
+  {
+    "slug": "tire-width-metadata",
+    "title": "Tire Width Metadata",
+    "category": "WHEEL",
+    "description": "Store a sample recorded tire width and measurement source.",
+    "version": 1
+  },
+  {
+    "slug": "wheel-circumference-calculator",
+    "title": "Wheel Circumference Calculator",
+    "category": "WHEEL",
+    "description": "Calculate the ideal circumference of an example circular diameter.",
+    "version": 1
+  },
+  {
+    "slug": "wheel-rotation-counter",
+    "title": "Wheel Rotation Counter",
+    "category": "WHEEL",
+    "description": "Count simulated rotations with reversible wheel motion.",
+    "version": 1
+  },
+  {
+    "slug": "wheel-rollover-preview",
+    "title": "Wheel Rollover Preview",
+    "category": "WHEEL",
+    "description": "Visualize mathematical rolling distance as a movable wheel.",
+    "version": 1
+  },
+  {
+    "slug": "rim-material-picker",
+    "title": "Rim Material Picker",
+    "category": "WHEEL",
+    "description": "Choose an illustrative rim material category.",
+    "version": 1
+  },
+  {
+    "slug": "wheel-finish-swatches",
+    "title": "Wheel Finish Swatches",
+    "category": "WHEEL",
+    "description": "Choose an illustrated wheel finish from three different original photos.",
+    "version": 1
+  },
+  {
+    "slug": "hub-type-selector",
+    "title": "Hub Type Selector",
+    "category": "WHEEL",
+    "description": "Choose from three illustrative hub categories.",
+    "version": 1
+  },
+  {
+    "slug": "spoke-count-stepper",
+    "title": "Spoke Count Stepper",
+    "category": "WHEEL",
+    "description": "Choose a sample catalog spoke count.",
+    "version": 1
+  },
+  {
+    "slug": "spoke-pattern-preview",
+    "title": "Spoke Pattern Preview",
+    "category": "WHEEL",
+    "description": "Switch between decorative geometric spoke graphics.",
+    "version": 1
+  },
+  {
+    "slug": "rim-depth-comparison",
+    "title": "Rim Depth Comparison",
+    "category": "WHEEL",
+    "description": "Compare two example rim-depth measurements.",
+    "version": 1
+  },
+  {
+    "slug": "tire-label-editor",
+    "title": "Tire Label Editor",
+    "category": "WHEEL",
+    "description": "Preview, save and undo an example tire catalog label.",
+    "version": 1
+  },
+  {
+    "slug": "tire-photo-attachment",
+    "title": "Tire Photo Attachment",
+    "category": "WHEEL",
+    "description": "Preview and attach a user-selected local image to a form.",
+    "version": 1
+  },
+  {
+    "slug": "tire-pressure-unit-converter",
+    "title": "Tire Pressure Unit Converter",
+    "category": "WHEEL",
+    "description": "Convert a sample numeric pressure between units without changing the stored kPa.",
+    "version": 1
+  },
+  {
+    "slug": "pressure-reading-logger",
+    "title": "Pressure Reading Logger",
+    "category": "WHEEL",
+    "description": "Record up to six example user-entered pressure readings.",
+    "version": 1
   }
 ];
