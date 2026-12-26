@@ -17,3 +17,9 @@
 | 13 | [Trip Odometer](../trip-odometer/) | COCKPIT | Accumulate a real simulated trip and lifetime total. |
 | 14 | [Trip Reset Dialog](../trip-reset-dialog/) | COCKPIT | Confirm or cancel clearing a local trip reading. |
 | 15 | [Digital Speed Stepper](../digital-speed-stepper/) | COCKPIT | Set a bounded simulated speed with selectable increments. |
+| 16 | [Ride Goal Range](../ride-goal-range/) | COCKPIT | Choose a constrained distance range for a local ride plan. |
+| 17 | [Cadence Interval Selection](../cadence-interval-selection/) | COCKPIT | Select a simulated cadence interval. |
+| 18 | [Effort Label Picker](../effort-label-picker/) | COCKPIT | Assign a descriptive label to a local ride entry. |
+| 19 | [Heart Rate Display Preference](../heart-rate-display-preference/) | COCKPIT | Choose how a manually entered example reading is displayed. |
+| 20 | [Route Unit Selector](../route-unit-selector/) | COCKPIT | Convert a local route distance without altering its canonical value. |
+| 21 | [Clock Format Switch](../clock-format-switch/) | COCKPIT | Display the same example time in 12- or 24-hour format. |
