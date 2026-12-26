@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-gear-development-calculator",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Calculate ideal distance per crank revolution from example values.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "gear-development-calculator"
+  },
+  "exports": {
+    ".": "./gear-development-calculator.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "gear-development-calculator.js",
+    "gear-development-calculator.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
