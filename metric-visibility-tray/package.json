@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-metric-visibility-tray",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Choose which metrics appear in a local display.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "metric-visibility-tray"
+  },
+  "exports": {
+    ".": "./metric-visibility-tray.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "metric-visibility-tray.js",
+    "metric-visibility-tray.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
