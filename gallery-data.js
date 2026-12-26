@@ -136,14 +136,14 @@ export const ITEMS=[
     "title": "Route Unit Selector",
     "category": "COCKPIT",
     "description": "Convert a local route distance without altering its canonical value.",
-    "version": 1
+    "version": 2
   },
   {
     "slug": "clock-format-switch",
     "title": "Clock Format Switch",
     "category": "COCKPIT",
     "description": "Display the same example time in 12- or 24-hour format.",
-    "version": 1
+    "version": 2
   },
   {
     "slug": "display-brightness-dial",
@@ -206,6 +206,69 @@ export const ITEMS=[
     "title": "Cockpit Settings Review",
     "category": "COCKPIT",
     "description": "Review staged settings before applying them locally.",
+    "version": 1
+  },
+  {
+    "slug": "chainring-count",
+    "title": "Chainring Count",
+    "category": "DRIVETRAIN",
+    "description": "Describe the number of rings in a sample inventory.",
+    "version": 1
+  },
+  {
+    "slug": "cassette-tooth-picker",
+    "title": "Cassette Tooth Picker",
+    "category": "DRIVETRAIN",
+    "description": "Choose an illustrative sprocket tooth count.",
+    "version": 1
+  },
+  {
+    "slug": "gear-development-calculator",
+    "title": "Gear Development Calculator",
+    "category": "DRIVETRAIN",
+    "description": "Calculate ideal distance per crank revolution from example values.",
+    "version": 1
+  },
+  {
+    "slug": "gear-ratio-comparison",
+    "title": "Gear Ratio Comparison",
+    "category": "DRIVETRAIN",
+    "description": "Compare two independently entered gear ratios.",
+    "version": 1
+  },
+  {
+    "slug": "gear-range-chart",
+    "title": "Gear Range Chart",
+    "category": "DRIVETRAIN",
+    "description": "Plot the ratios in an illustrative sprocket range.",
+    "version": 1
+  },
+  {
+    "slug": "gear-pair-matrix",
+    "title": "Gear Pair Matrix",
+    "category": "DRIVETRAIN",
+    "description": "Choose from 16 mathematical front/rear gear combinations.",
+    "version": 1
+  },
+  {
+    "slug": "gear-jump-comparison",
+    "title": "Gear Jump Comparison",
+    "category": "DRIVETRAIN",
+    "description": "Compare the percentage ratio change between two rear tooth counts.",
+    "version": 1
+  },
+  {
+    "slug": "cadence-speed-calculator",
+    "title": "Cadence-Speed Calculator",
+    "category": "DRIVETRAIN",
+    "description": "Calculate an ideal mathematical speed from example inputs.",
+    "version": 1
+  },
+  {
+    "slug": "chainring-inventory",
+    "title": "Chainring Inventory",
+    "category": "DRIVETRAIN",
+    "description": "Maintain an example inventory of chainring sizes and quantities.",
     "version": 1
   }
 ];
