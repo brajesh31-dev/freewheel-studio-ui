@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-display-contrast-meter",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Check the contrast ratio of two user-selected display colors.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "display-contrast-meter"
+  },
+  "exports": {
+    ".": "./display-contrast-meter.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "display-contrast-meter.js",
+    "display-contrast-meter.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
