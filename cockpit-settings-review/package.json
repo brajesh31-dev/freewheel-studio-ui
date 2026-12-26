@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-cockpit-settings-review",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Review staged settings before applying them locally.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "cockpit-settings-review"
+  },
+  "exports": {
+    ".": "./cockpit-settings-review.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "cockpit-settings-review.js",
+    "cockpit-settings-review.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
