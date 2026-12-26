@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-wheel-finish-swatches",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Choose an illustrated wheel finish from three different original photos.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "wheel-finish-swatches"
+  },
+  "exports": {
+    ".": "./wheel-finish-swatches.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "wheel-finish-swatches.js",
+    "wheel-finish-swatches.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
