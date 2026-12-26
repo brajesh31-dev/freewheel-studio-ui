@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-heart-rate-display-preference",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Choose how a manually entered example reading is displayed.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "heart-rate-display-preference"
+  },
+  "exports": {
+    ".": "./heart-rate-display-preference.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "heart-rate-display-preference.js",
+    "heart-rate-display-preference.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
