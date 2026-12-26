@@ -48,5 +48,23 @@ export const behaviors={
  },
  'digital-speed-stepper':async(p,c)=>{
  await c.getByRole('combobox',{name:'Increment size'}).selectOption('10');await c.getByRole('button',{name:'Increase speed'}).click();assert.equal(await c.evaluate(e=>e.value),30);await c.getByRole('spinbutton',{name:'Displayed speed (km/h)'}).fill('119');await c.getByRole('spinbutton').press('Tab');await c.getByRole('button',{name:'Increase speed'}).click();assert.equal(await c.evaluate(e=>e.value),120);assert.ok(await c.getByRole('button',{name:'Increase speed'}).isDisabled())
+ },
+'ride-goal-range':async(p,c)=>{
+ await c.getByRole('slider',{name:'Minimum distance (km)'}).press('End');assert.deepEqual(await c.evaluate(e=>e.value),{min:75,max:80,span:5});await c.getByRole('slider',{name:'Maximum distance (km)'}).press('Home');await c.getByRole('button',{name:'Shift +10 km'}).click();assert.deepEqual(await c.evaluate(e=>e.value),{min:85,max:90,span:5})
+ },
+ 'cadence-interval-selection':async(p,c)=>{
+ await c.getByRole('slider',{name:'Lower cadence marker (RPM)'}).press('End');assert.deepEqual(await c.evaluate(e=>e.value),{lower:85,upper:90});await c.getByRole('slider',{name:'Upper cadence marker (RPM)'}).press('Home');await c.getByRole('button',{name:'Reset 70–90'}).click();assert.deepEqual(await c.evaluate(e=>e.value),{lower:70,upper:90})
+ },
+ 'effort-label-picker':async(p,c)=>{
+ await c.getByRole('radio',{name:'Steady'}).check();assert.equal(await c.evaluate(e=>e.value),'steady');await c.getByRole('button',{name:'Clear label'}).click();assert.equal(await c.evaluate(e=>e.value),'unset')
+ },
+'heart-rate-display-preference':async(p,c)=>{
+ await c.getByRole('radio',{name:'Hide reading'}).check();assert.deepEqual(await c.evaluate(e=>e.value),{bpm:82,mode:'hidden'});await c.getByRole('radio',{name:'Number and unit'}).check();assert.deepEqual(await c.evaluate(e=>e.value),{bpm:82,mode:'with-unit'})
+ },
+ 'route-unit-selector':async(p,c)=>{
+ await c.getByRole('combobox',{name:'Display unit'}).selectOption('km');assert.deepEqual(await c.evaluate(e=>e.value),{metres:16093.44,unit:'km'});assert.equal(await c.locator('output').textContent(),'16.093 km');await c.getByRole('combobox',{name:'Display unit'}).selectOption('mi');assert.equal(await c.locator('output').textContent(),'10 mi')
+ },
+ 'clock-format-switch':async(p,c)=>{
+ await c.getByRole('switch',{name:'24-hour format'}).uncheck();assert.deepEqual(await c.evaluate(e=>e.value),{minutes:810,format:'12'});assert.equal(await c.locator('output').textContent(),'1:30 PM');await c.getByLabel('Example local time').fill('00:00');await c.getByLabel('Example local time').press('Tab');assert.equal(await c.locator('output').textContent(),'12:00 AM')
  }
 };
