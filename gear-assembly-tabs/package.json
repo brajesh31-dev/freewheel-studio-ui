@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-gear-assembly-tabs",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Switch between three original drivetrain part photographs.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "gear-assembly-tabs"
+  },
+  "exports": {
+    ".": "./gear-assembly-tabs.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "gear-assembly-tabs.js",
+    "gear-assembly-tabs.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
