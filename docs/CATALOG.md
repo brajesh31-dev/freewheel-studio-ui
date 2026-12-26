@@ -56,3 +56,24 @@
 | 52 | [Drivetrain Label](../drivetrain-label/) | DRIVETRAIN | Build a sample drivetrain inventory label. |
 | 53 | [Drive Type Toggle](../drive-type-toggle/) | DRIVETRAIN | Select a sample chain or belt drive category. |
 | 54 | [Sprocket Photo Compare](../sprocket-photo-compare/) | DRIVETRAIN | Compare two different original sprocket photographs. |
+| 55 | [Gear Assembly Tabs](../gear-assembly-tabs/) | DRIVETRAIN | Switch between three original drivetrain part photographs. |
+| 56 | [Chain Wear Record](../chain-wear-record/) | DRIVETRAIN | Record user-entered example observations without interpreting them. |
+| 57 | [Chain Length Record](../chain-length-record/) | DRIVETRAIN | Store a sample chain link count and record label. |
+| 58 | [Lubrication Log](../lubrication-log/) | DRIVETRAIN | Record a dated sample historical entry. |
+| 59 | [Drivetrain Service History](../drivetrain-service-history/) | DRIVETRAIN | Browse and select from fictional local historical records. |
+| 60 | [Gear Notes Annotation](../gear-notes-annotation/) | DRIVETRAIN | Attach local notes to selectable photo markers. |
+| 61 | [Wheel Diameter Selector](../wheel-diameter-selector/) | WHEEL | Choose an illustrative catalog rim diameter. |
+| 62 | [Tire Width Metadata](../tire-width-metadata/) | WHEEL | Store a sample recorded tire width and measurement source. |
+| 63 | [Wheel Circumference Calculator](../wheel-circumference-calculator/) | WHEEL | Calculate the ideal circumference of an example circular diameter. |
+| 64 | [Wheel Rotation Counter](../wheel-rotation-counter/) | WHEEL | Count simulated rotations with reversible wheel motion. |
+| 65 | [Wheel Rollover Preview](../wheel-rollover-preview/) | WHEEL | Visualize mathematical rolling distance as a movable wheel. |
+| 66 | [Rim Material Picker](../rim-material-picker/) | WHEEL | Choose an illustrative rim material category. |
+| 67 | [Wheel Finish Swatches](../wheel-finish-swatches/) | WHEEL | Choose an illustrated wheel finish from three different original photos. |
+| 68 | [Hub Type Selector](../hub-type-selector/) | WHEEL | Choose from three illustrative hub categories. |
+| 69 | [Spoke Count Stepper](../spoke-count-stepper/) | WHEEL | Choose a sample catalog spoke count. |
+| 70 | [Spoke Pattern Preview](../spoke-pattern-preview/) | WHEEL | Switch between decorative geometric spoke graphics. |
+| 71 | [Rim Depth Comparison](../rim-depth-comparison/) | WHEEL | Compare two example rim-depth measurements. |
+| 72 | [Tire Label Editor](../tire-label-editor/) | WHEEL | Preview, save and undo an example tire catalog label. |
+| 73 | [Tire Photo Attachment](../tire-photo-attachment/) | WHEEL | Preview and attach a user-selected local image to a form. |
+| 74 | [Tire Pressure Unit Converter](../tire-pressure-unit-converter/) | WHEEL | Convert a sample numeric pressure between units without changing the stored kPa. |
+| 75 | [Pressure Reading Logger](../pressure-reading-logger/) | WHEEL | Record up to six example user-entered pressure readings. |
