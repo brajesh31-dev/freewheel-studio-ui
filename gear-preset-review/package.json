@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-gear-preset-review",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Review a pair of example gear counts before applying.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "gear-preset-review"
+  },
+  "exports": {
+    ".": "./gear-preset-review.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "gear-preset-review.js",
+    "gear-preset-review.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
