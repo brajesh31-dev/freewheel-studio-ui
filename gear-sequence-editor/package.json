@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-gear-sequence-editor",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Edit a sequence of four independent catalog gear sizes.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "gear-sequence-editor"
+  },
+  "exports": {
+    ".": "./gear-sequence-editor.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "gear-sequence-editor.js",
+    "gear-sequence-editor.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
