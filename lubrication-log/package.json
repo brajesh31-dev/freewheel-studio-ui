@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-lubrication-log",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Record a dated sample historical entry.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "lubrication-log"
+  },
+  "exports": {
+    ".": "./lubrication-log.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "lubrication-log.js",
+    "lubrication-log.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
