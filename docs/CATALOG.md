@@ -41,3 +41,18 @@
 | 37 | [Gear Jump Comparison](../gear-jump-comparison/) | DRIVETRAIN | Compare the percentage ratio change between two rear tooth counts. |
 | 38 | [Cadence-Speed Calculator](../cadence-speed-calculator/) | DRIVETRAIN | Calculate an ideal mathematical speed from example inputs. |
 | 39 | [Chainring Inventory](../chainring-inventory/) | DRIVETRAIN | Maintain an example inventory of chainring sizes and quantities. |
+| 40 | [Cassette Inventory](../cassette-inventory/) | DRIVETRAIN | Allocate and release quantities from three illustrative stock bins. |
+| 41 | [Ratio Bookmark](../ratio-bookmark/) | DRIVETRAIN | Bookmark mathematical ratio examples. |
+| 42 | [Transmission Configuration](../transmission-configuration/) | DRIVETRAIN | Edit catalog metadata and toggle an exploded visual preview. |
+| 43 | [Front Ring Stepper](../front-ring-stepper/) | DRIVETRAIN | Enter a bounded front ring tooth count. |
+| 44 | [Rear Cog Stepper](../rear-cog-stepper/) | DRIVETRAIN | Browse discrete rear cog catalog sizes with filtering. |
+| 45 | [Gear Sequence Editor](../gear-sequence-editor/) | DRIVETRAIN | Edit a sequence of four independent catalog gear sizes. |
+| 46 | [Gear Preset Select](../gear-preset-select/) | DRIVETRAIN | Select one of three stored mathematical ratio examples. |
+| 47 | [Gear Preset Name](../gear-preset-name/) | DRIVETRAIN | Edit and save a local preset name with draft isolation. |
+| 48 | [Gear Preset Review](../gear-preset-review/) | DRIVETRAIN | Review a pair of example gear counts before applying. |
+| 49 | [Gear Ratio Export](../gear-ratio-export/) | DRIVETRAIN | Download an exact CSV or JSON sample ratio file. |
+| 50 | [Crank Length Metadata](../crank-length-metadata/) | DRIVETRAIN | Record an example crank-length catalog value. |
+| 51 | [Pedal Type Picker](../pedal-type-picker/) | DRIVETRAIN | Choose a sample pedal category. |
+| 52 | [Drivetrain Label](../drivetrain-label/) | DRIVETRAIN | Build a sample drivetrain inventory label. |
+| 53 | [Drive Type Toggle](../drive-type-toggle/) | DRIVETRAIN | Select a sample chain or belt drive category. |
+| 54 | [Sprocket Photo Compare](../sprocket-photo-compare/) | DRIVETRAIN | Compare two different original sprocket photographs. |
