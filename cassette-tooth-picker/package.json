@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-cassette-tooth-picker",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Choose an illustrative sprocket tooth count.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "cassette-tooth-picker"
+  },
+  "exports": {
+    ".": "./cassette-tooth-picker.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "cassette-tooth-picker.js",
+    "cassette-tooth-picker.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
