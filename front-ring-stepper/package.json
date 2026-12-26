@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-front-ring-stepper",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Enter a bounded front ring tooth count.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "front-ring-stepper"
+  },
+  "exports": {
+    ".": "./front-ring-stepper.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "front-ring-stepper.js",
+    "front-ring-stepper.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
