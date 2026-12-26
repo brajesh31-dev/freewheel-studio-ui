@@ -120,5 +120,50 @@ export const behaviors={
  },
  'chainring-inventory':async(p,c)=>{
  await c.getByRole('button',{name:'Add one ring'}).click();assert.deepEqual(await c.evaluate(e=>e.value),[{teeth:32,quantity:1},{teeth:42,quantity:3}]);await c.getByRole('button',{name:'Remove one 32T ring'}).click();assert.deepEqual(await c.evaluate(e=>e.value),[{teeth:42,quantity:3}]);await c.getByRole('button',{name:'Undo inventory change'}).click();assert.deepEqual(await c.evaluate(e=>e.value),[{teeth:32,quantity:1},{teeth:42,quantity:3}])
+ },
+'cassette-inventory':async(p,c)=>{
+ for(let i=0;i<4;i++)await c.getByRole('button',{name:'Allocate Road sample'}).click();assert.deepEqual(await c.evaluate(e=>e.value),{road:4,gravel:0,commute:0});assert.ok(await c.getByRole('button',{name:'Allocate Road sample'}).isDisabled());await c.getByRole('button',{name:'Release Road sample'}).click();assert.equal((await c.evaluate(e=>e.value)).road,3);await c.getByRole('button',{name:'Release all'}).click();assert.deepEqual(await c.evaluate(e=>e.value),{road:0,gravel:0,commute:0})
+ },
+ 'ratio-bookmark':async(p,c)=>{
+ await c.getByRole('button',{name:'Bookmark 32 / 28'}).click();assert.deepEqual(await c.evaluate(e=>e.value),['32-28','42-21']);await c.getByRole('button',{name:'Bookmark 42 / 21'}).click();assert.deepEqual(await c.evaluate(e=>e.value),['32-28']);await c.getByRole('button',{name:'Undo bookmark change'}).click();assert.deepEqual(await c.evaluate(e=>e.value),['32-28','42-21'])
+ },
+ 'transmission-configuration':async(p,c)=>{
+ await c.getByRole('combobox',{name:'Front ring count'}).selectOption('3');await c.getByRole('combobox',{name:'Rear cog count'}).selectOption('12');await c.getByRole('checkbox',{name:'Exploded preview'}).check();assert.deepEqual(await c.evaluate(e=>e.value),{frontRings:3,rearCogs:12,view:'exploded'});assert.equal(await c.locator('output').textContent(),'36 theoretical pairs');await c.getByRole('checkbox',{name:'Exploded preview'}).uncheck();assert.equal((await c.evaluate(e=>e.value)).view,'assembled')
+ },
+'front-ring-stepper':async(p,c)=>{
+ await c.getByRole('button',{name:'Increase front teeth'}).click();assert.deepEqual(await c.evaluate(e=>e.value),{teeth:44,step:2});await c.getByRole('radio',{name:'Single tooth'}).check();await c.getByRole('button',{name:'Decrease front teeth'}).click();assert.deepEqual(await c.evaluate(e=>e.value),{teeth:43,step:1})
+ },
+ 'rear-cog-stepper':async(p,c)=>{
+ await c.getByRole('slider',{name:'Catalog position'}).press('Home');assert.deepEqual(await c.evaluate(e=>e.value),{teeth:11,skipSmall:false});await c.getByRole('checkbox',{name:'Filter out sizes below 16T'}).check();assert.deepEqual(await c.evaluate(e=>e.value),{teeth:16,skipSmall:true});await c.getByRole('button',{name:'Next size'}).click();assert.equal((await c.evaluate(e=>e.value)).teeth,18)
+ },
+ 'gear-sequence-editor':async(p,c)=>{
+ await c.getByRole('combobox',{name:'Slot 1'}).selectOption('21');assert.deepEqual(await c.evaluate(e=>e.value),[21,16,12,28]);await c.getByRole('button',{name:'Sort smallest first'}).click();assert.deepEqual(await c.evaluate(e=>e.value),[12,16,21,28]);await c.getByRole('button',{name:'Undo sequence'}).click();assert.deepEqual(await c.evaluate(e=>e.value),[21,16,12,28])
+ },
+'gear-preset-select':async(p,c)=>{
+ await c.getByRole('radio',{name:'Sample C · 48/16'}).check();assert.equal(await c.evaluate(e=>e.value),'c');assert.equal(await c.locator('output').textContent(),'48 / 16 = 3.000');await c.getByRole('radio',{name:'Sample A · 32/28'}).check();assert.equal(await c.evaluate(e=>e.value),'a')
+ },
+ 'gear-preset-name':async(p,c)=>{
+ await c.getByRole('textbox',{name:'Draft name'}).fill('  City  sample  ');assert.equal(await c.evaluate(e=>e.value),'Weekend sample');await c.getByRole('button',{name:'Save name'}).click();assert.equal(await c.evaluate(e=>e.value),'City sample');await c.getByRole('textbox',{name:'Draft name'}).fill('');assert.ok(await c.getByRole('button',{name:'Save name'}).isDisabled());await c.getByRole('button',{name:'Discard draft'}).click();await c.getByRole('button',{name:'Undo saved name'}).click();assert.equal(await c.evaluate(e=>e.value),'Weekend sample')
+ },
+ 'gear-preset-review':async(p,c)=>{
+ await c.getByRole('spinbutton',{name:'Draft front teeth'}).fill('48');assert.deepEqual(await c.evaluate(e=>e.value),{front:42,rear:21});await c.getByRole('button',{name:'Review pair'}).click();await c.getByRole('button',{name:'Cancel',exact:true}).click();assert.deepEqual(await c.evaluate(e=>e.value),{front:42,rear:21});await c.getByRole('button',{name:'Review pair'}).click();await c.getByRole('button',{name:'Apply pair'}).click();assert.deepEqual(await c.evaluate(e=>e.value),{front:48,rear:21});await c.getByRole('button',{name:'Undo applied pair'}).click();assert.deepEqual(await c.evaluate(e=>e.value),{front:42,rear:21})
+ },
+'gear-ratio-export':async(p,c)=>{
+ assert.equal(await c.locator('pre').textContent(),'front,rear,ratio\n32,28,1.142857\n42,21,2\n48,16,3\n');await c.getByRole('combobox',{name:'File format'}).selectOption('json');await c.getByRole('checkbox',{name:'Include calculated ratio column'}).uncheck();const expected=await c.locator('pre').textContent();assert.deepEqual(JSON.parse(expected),[{front:32,rear:28},{front:42,rear:21},{front:48,rear:16}]);const d=p.waitForEvent('download');await c.getByRole('button',{name:'Download file'}).click();const file=await d;assert.equal(file.suggestedFilename(),'freewheel-ratios.json');assert.equal(await (await import('node:fs/promises')).readFile(await file.path(),'utf8'),expected)
+ },
+ 'crank-length-metadata':async(p,c)=>{
+ await c.getByRole('radio',{name:'Inches'}).check();assert.deepEqual(await c.evaluate(e=>e.value),{mm:170,unit:'in'});assert.equal(await c.locator('output').textContent(),'6.693 in');await c.getByRole('radio',{name:'Millimetres'}).check();assert.equal(await c.locator('output').textContent(),'170 mm')
+ },
+ 'pedal-type-picker':async(p,c)=>{
+ await c.getByRole('radio',{name:'Clipless'}).check();assert.equal(await c.evaluate(e=>e.value),'clipless');await c.getByRole('radio',{name:'Folding'}).check();assert.equal(await c.evaluate(e=>e.value),'folding')
+ },
+'drivetrain-label':async(p,c)=>{
+ await c.getByRole('combobox',{name:'Inventory status'}).selectOption('reserved');await c.getByRole('combobox',{name:'Finish'}).selectOption('blue');assert.deepEqual(await c.evaluate(e=>e.value),{finish:'blue',status:'reserved',includeFinish:true});await c.getByRole('checkbox',{name:'Include finish in label'}).uncheck();assert.equal(await c.locator('output').textContent(),'reserved')
+ },
+ 'drive-type-toggle':async(p,c)=>{
+ await c.getByRole('radio',{name:'Belt drive'}).check();assert.equal(await c.evaluate(e=>e.value),'belt');await c.getByRole('radio',{name:'Chain drive'}).check();assert.equal(await c.evaluate(e=>e.value),'chain')
+ },
+ 'sprocket-photo-compare':async(p,c)=>{
+ await c.getByRole('slider',{name:'Left image coverage (%)'}).press('Home');assert.deepEqual(await c.evaluate(e=>e.value),{split:0,swapped:false});await c.getByRole('button',{name:'Swap images'}).click();await c.getByRole('slider',{name:'Left image coverage (%)'}).press('End');assert.deepEqual(await c.evaluate(e=>e.value),{split:100,swapped:true})
  }
 };
