@@ -165,5 +165,68 @@ export const behaviors={
  },
  'sprocket-photo-compare':async(p,c)=>{
  await c.getByRole('slider',{name:'Left image coverage (%)'}).press('Home');assert.deepEqual(await c.evaluate(e=>e.value),{split:0,swapped:false});await c.getByRole('button',{name:'Swap images'}).click();await c.getByRole('slider',{name:'Left image coverage (%)'}).press('End');assert.deepEqual(await c.evaluate(e=>e.value),{split:100,swapped:true})
+ },
+'gear-assembly-tabs':async(p,c)=>{
+ await c.getByRole('tab',{name:'Front ring'}).press('ArrowRight');assert.equal(await c.evaluate(e=>e.value),'rear');await c.getByRole('tab',{name:'Rear cassette'}).press('End');assert.equal(await c.evaluate(e=>e.value),'chain');assert.ok(await c.getByRole('tabpanel',{name:'Chain'}).isVisible())
+ },
+ 'chain-wear-record':async(p,c)=>{
+ await c.getByRole('button',{name:'Record observation'}).click();assert.deepEqual(await c.evaluate(e=>e.value),[{date:'2026-06-01',reading:0.5}]);await c.getByRole('spinbutton',{name:'User-entered reading (%)'}).fill('0.75');await c.getByRole('button',{name:'Record observation'}).click();assert.equal((await c.evaluate(e=>e.value)).length,2);await c.getByRole('button',{name:'Undo record'}).click();assert.deepEqual(await c.evaluate(e=>e.value),[{date:'2026-06-01',reading:0.5}])
+ },
+ 'chain-length-record':async(p,c)=>{
+ await c.getByRole('spinbutton',{name:'Recorded number of links'}).fill('120');await c.getByRole('spinbutton',{name:'Recorded number of links'}).press('Tab');await c.getByRole('combobox',{name:'Record label'}).selectOption('counted');assert.deepEqual(await c.evaluate(e=>e.value),{links:120,note:'counted'})
+ },
+'lubrication-log':async(p,c)=>{
+ await c.getByRole('button',{name:'Add log entry'}).click();assert.deepEqual(await c.evaluate(e=>e.value),[{date:'2026-06-01',label:'Recorded'}]);await c.getByRole('textbox',{name:'Entry label'}).fill('Example note');await c.getByRole('button',{name:'Add log entry'}).click();assert.equal((await c.evaluate(e=>e.value)).length,2);await c.getByRole('button',{name:'Undo log entry'}).click();assert.deepEqual(await c.evaluate(e=>e.value),[{date:'2026-06-01',label:'Recorded'}])
+ },
+ 'drivetrain-service-history':async(p,c)=>{
+ await c.getByRole('combobox',{name:'Filter'}).selectOption('inspection');assert.equal(await c.locator('li').count(),2);await c.getByRole('combobox',{name:'Order'}).selectOption('oldest');await c.getByRole('button',{name:'2026-04-12 · Example observation'}).click();assert.deepEqual(await c.evaluate(e=>e.value),{filter:'inspection',sort:'oldest',selected:'A-01'});await c.getByRole('combobox',{name:'Filter'}).selectOption('note');assert.equal((await c.evaluate(e=>e.value)).selected,null)
+ },
+ 'gear-notes-annotation':async(p,c)=>{
+ await c.getByRole('textbox',{name:'Draft note'}).fill('Example detail');await c.getByRole('button',{name:'Annotate top'}).click();assert.deepEqual(await c.evaluate(e=>e.value),{point:'top',text:''});await c.getByRole('button',{name:'Save annotation'}).click();assert.deepEqual(await c.evaluate(e=>e.value),{point:'top',text:'Example detail'});await c.getByRole('button',{name:'Clear annotation'}).click();await c.getByRole('button',{name:'Undo annotation'}).click();assert.equal((await c.evaluate(e=>e.value)).text,'Example detail')
+ },
+'wheel-diameter-selector':async(p,c)=>{
+ await c.getByRole('radio',{name:'406 mm'}).check();assert.equal(await c.evaluate(e=>e.value),406);await c.getByRole('radio',{name:'622 mm'}).check();assert.equal(await c.evaluate(e=>e.value),622)
+ },
+ 'tire-width-metadata':async(p,c)=>{
+ await c.getByRole('spinbutton',{name:'Recorded width (mm)'}).fill('40');await c.getByRole('spinbutton',{name:'Recorded width (mm)'}).press('Tab');await c.getByRole('combobox',{name:'Value source'}).selectOption('measured');assert.deepEqual(await c.evaluate(e=>e.value),{mm:40,source:'measured'})
+ },
+ 'wheel-circumference-calculator':async(p,c)=>{
+ assert.equal(await c.locator('output').textContent(),'2199.11 mm');await c.getByRole('combobox',{name:'Display unit'}).selectOption('m');assert.equal(await c.locator('output').textContent(),'2.199 m');await c.getByRole('spinbutton',{name:'Example outer diameter (mm)'}).fill('1000');await c.getByRole('spinbutton',{name:'Example outer diameter (mm)'}).press('Tab');assert.equal(await c.locator('output').textContent(),'3.142 m')
+ },
+'wheel-rotation-counter':async(p,c)=>{
+ await c.getByRole('button',{name:'Add rotation'}).click();await c.getByRole('button',{name:'Add rotation'}).click();assert.equal(await c.evaluate(e=>e.value),2);await c.getByRole('button',{name:'Remove rotation'}).click();assert.equal(await c.evaluate(e=>e.value),1);await c.getByRole('button',{name:'Undo count'}).click();assert.equal(await c.evaluate(e=>e.value),2)
+ },
+ 'wheel-rollover-preview':async(p,c)=>{
+ await c.getByRole('slider',{name:'Simulated wheel turns'}).press('End');assert.deepEqual(await c.evaluate(e=>e.value),{rotations:4,circumference:2.1});assert.equal(await c.locator('output').textContent(),'8.40 m');await c.getByRole('slider',{name:'Simulated wheel turns'}).press('Home');assert.equal(await c.locator('output').textContent(),'0.00 m')
+ },
+ 'rim-material-picker':async(p,c)=>{
+ await c.getByRole('radio',{name:'Carbon composite'}).check();assert.equal(await c.evaluate(e=>e.value),'carbon');await c.getByRole('radio',{name:'Steel'}).check();assert.equal(await c.evaluate(e=>e.value),'steel')
+ },
+'wheel-finish-swatches':async(p,c)=>{
+ await c.getByRole('radio',{name:'Cobalt enamel'}).check();assert.equal(await c.evaluate(e=>e.value),'blue');await c.getByRole('radio',{name:'Satin black'}).check();assert.equal(await c.evaluate(e=>e.value),'black')
+ },
+ 'hub-type-selector':async(p,c)=>{
+ await c.getByRole('button',{name:'Rear freehub'}).click();assert.equal(await c.evaluate(e=>e.value),'freehub');await c.getByRole('button',{name:'Dynamo-style hub'}).click();assert.equal(await c.evaluate(e=>e.value),'dynamo')
+ },
+ 'spoke-count-stepper':async(p,c)=>{
+ await c.getByRole('button',{name:'Next count'}).click();assert.equal(await c.evaluate(e=>e.value),36);assert.equal(await c.locator('.lines i').count(),36);await c.getByRole('combobox',{name:'Catalog spoke count'}).selectOption('16');assert.equal(await c.locator('.lines i').count(),16);assert.ok(await c.getByRole('button',{name:'Previous count'}).isDisabled())
+ },
+'spoke-pattern-preview':async(p,c)=>{
+ await c.getByRole('radio',{name:'Clockwise fan'}).check();await c.getByRole('combobox',{name:'Graphic line count'}).selectOption('32');assert.deepEqual(await c.evaluate(e=>e.value),{pattern:'clockwise',count:32});assert.equal(await c.locator('svg line').count(),32);await c.getByRole('radio',{name:'Radial graphic'}).check();assert.equal((await c.evaluate(e=>e.value)).pattern,'radial')
+ },
+ 'rim-depth-comparison':async(p,c)=>{
+ assert.equal(await c.locator('output').textContent(),'B greater by 20 mm');await c.getByRole('button',{name:'Swap depths'}).click();assert.deepEqual(await c.evaluate(e=>e.value),{a:45,b:25});assert.equal(await c.locator('output').textContent(),'A greater by 20 mm')
+ },
+ 'tire-label-editor':async(p,c)=>{
+ await c.getByRole('textbox',{name:'Draft model name'}).fill('Example label');await c.getByRole('spinbutton',{name:'Draft width (mm)'}).fill('40');assert.deepEqual(await c.evaluate(e=>e.value),{name:'Sample tire',width:32});await c.getByRole('button',{name:'Save label'}).click();assert.deepEqual(await c.evaluate(e=>e.value),{name:'Example label',width:40});await c.getByRole('button',{name:'Undo saved label'}).click();assert.deepEqual(await c.evaluate(e=>e.value),{name:'Sample tire',width:32})
+ },
+'tire-photo-attachment':async(p,c)=>{
+ const buffer=await (await import('node:fs/promises')).readFile('tire-photo-attachment/art/photo.webp');await c.getByLabel('Photo file (PNG, JPEG, WebP)').setInputFiles({name:'sample.webp',mimeType:'image/webp',buffer});await p.waitForFunction(()=>document.querySelector('freewheel-tire-photo-attachment').value?.name==='sample.webp');assert.deepEqual(await c.evaluate(e=>e.value),{name:'sample.webp',size:buffer.length,type:'image/webp'});assert.equal(await p.locator('form').evaluate(f=>new FormData(f).get('tire-photo-attachment').name),'sample.webp');await c.getByRole('button',{name:'Remove photo'}).click();assert.equal(await c.evaluate(e=>e.value),null)
+ },
+ 'tire-pressure-unit-converter':async(p,c)=>{
+ await c.getByRole('combobox',{name:'Display unit'}).selectOption('bar');assert.equal(await c.locator('output').textContent(),'2 bar');await c.getByRole('combobox',{name:'Display unit'}).selectOption('psi');assert.equal(await c.locator('output').textContent(),'29.008 psi');assert.deepEqual(await c.evaluate(e=>e.value),{kPa:200,unit:'psi'})
+ },
+ 'pressure-reading-logger':async(p,c)=>{
+ await c.getByRole('button',{name:'Record value'}).click();await c.getByRole('combobox',{name:'Record position'}).selectOption('rear');await c.getByRole('spinbutton',{name:'Example recorded kPa'}).fill('220');await c.getByRole('button',{name:'Record value'}).click();assert.deepEqual(await c.evaluate(e=>e.value),[{kPa:200,position:'front'},{kPa:220,position:'rear'}]);await c.getByRole('button',{name:'Undo reading'}).click();assert.deepEqual(await c.evaluate(e=>e.value),[{kPa:200,position:'front'}])
  }
 };
