@@ -19,7 +19,13 @@
     "./ride-mode-tabs": "./ride-mode-tabs/ride-mode-tabs.js",
     "./trip-odometer": "./trip-odometer/trip-odometer.js",
     "./trip-reset-dialog": "./trip-reset-dialog/trip-reset-dialog.js",
-    "./digital-speed-stepper": "./digital-speed-stepper/digital-speed-stepper.js"
+    "./digital-speed-stepper": "./digital-speed-stepper/digital-speed-stepper.js",
+    "./ride-goal-range": "./ride-goal-range/ride-goal-range.js",
+    "./cadence-interval-selection": "./cadence-interval-selection/cadence-interval-selection.js",
+    "./effort-label-picker": "./effort-label-picker/effort-label-picker.js",
+    "./heart-rate-display-preference": "./heart-rate-display-preference/heart-rate-display-preference.js",
+    "./route-unit-selector": "./route-unit-selector/route-unit-selector.js",
+    "./clock-format-switch": "./clock-format-switch/clock-format-switch.js"
   },
   "files": [
     "cadence-gauge",
@@ -37,6 +43,12 @@
     "trip-odometer",
     "trip-reset-dialog",
     "digital-speed-stepper",
+    "ride-goal-range",
+    "cadence-interval-selection",
+    "effort-label-picker",
+    "heart-rate-display-preference",
+    "route-unit-selector",
+    "clock-format-switch",
     "README.md",
     "LICENSE",
     "NOTICE.md",
