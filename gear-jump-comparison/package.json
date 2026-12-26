@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-gear-jump-comparison",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Compare the percentage ratio change between two rear tooth counts.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "gear-jump-comparison"
+  },
+  "exports": {
+    ".": "./gear-jump-comparison.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "gear-jump-comparison.js",
+    "gear-jump-comparison.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
