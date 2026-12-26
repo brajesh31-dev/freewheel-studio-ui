@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-wheel-circumference-calculator",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Calculate the ideal circumference of an example circular diameter.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "wheel-circumference-calculator"
+  },
+  "exports": {
+    ".": "./wheel-circumference-calculator.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "wheel-circumference-calculator.js",
+    "wheel-circumference-calculator.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
