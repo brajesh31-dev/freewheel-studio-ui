@@ -93,5 +93,32 @@ export const behaviors={
  },
  'cockpit-settings-review':async(p,c)=>{
  await c.getByRole('combobox',{name:'Distance display'}).selectOption('mi');assert.deepEqual(await c.evaluate(e=>e.value),{units:'km',format:'24',sound:false});await c.getByRole('button',{name:'Review changes'}).click();await c.getByRole('button',{name:'Cancel',exact:true}).click();assert.equal((await c.evaluate(e=>e.value)).units,'km');await c.getByRole('button',{name:'Review changes'}).click();await c.getByRole('button',{name:'Apply changes'}).click();assert.equal((await c.evaluate(e=>e.value)).units,'mi');await c.getByRole('button',{name:'Undo applied changes'}).click();assert.equal((await c.evaluate(e=>e.value)).units,'km')
+ },
+'chainring-count':async(p,c)=>{
+ await c.getByRole('radio',{name:'3 rings'}).check();assert.equal(await c.evaluate(e=>e.value),3);await c.getByRole('radio',{name:'1 ring',exact:true}).check();assert.equal(await c.evaluate(e=>e.value),1)
+ },
+ 'cassette-tooth-picker':async(p,c)=>{
+ await c.getByRole('button',{name:'Larger cog'}).click();assert.equal(await c.evaluate(e=>e.value),19);await c.getByRole('combobox',{name:'Tooth count'}).selectOption('36');assert.ok(await c.getByRole('button',{name:'Larger cog'}).isDisabled());await c.getByRole('button',{name:'Smaller cog'}).click();assert.equal(await c.evaluate(e=>e.value),32)
+ },
+ 'gear-development-calculator':async(p,c)=>{
+ assert.equal(await c.locator('output').textContent(),'3.15 m/rev');await c.getByRole('spinbutton',{name:'Front teeth'}).fill('56');await c.getByRole('spinbutton',{name:'Front teeth'}).press('Tab');assert.equal(await c.locator('output').textContent(),'4.20 m/rev');await c.getByRole('spinbutton',{name:'Wheel circumference (m)'}).fill('2');await c.getByRole('spinbutton',{name:'Wheel circumference (m)'}).press('Tab');assert.equal(await c.locator('output').textContent(),'4.00 m/rev')
+ },
+'gear-ratio-comparison':async(p,c)=>{
+ assert.equal(await c.locator('output').textContent(),'A higher by 0.500');await c.getByRole('button',{name:'Swap pairs'}).click();assert.deepEqual(await c.evaluate(e=>e.value),{a:{front:36,rear:24},b:{front:42,rear:21}});assert.equal(await c.locator('output').textContent(),'B higher by 0.500')
+ },
+ 'gear-range-chart':async(p,c)=>{
+ await c.getByRole('combobox',{name:'Smallest rear'}).selectOption('36');assert.deepEqual(await c.evaluate(e=>e.value),{front:42,min:36,max:36});assert.equal(await c.locator('.bar').count(),1);await c.getByRole('combobox',{name:'Largest rear'}).selectOption('11');assert.deepEqual(await c.evaluate(e=>e.value),{front:42,min:11,max:11})
+ },
+ 'gear-pair-matrix':async(p,c)=>{
+ await c.getByRole('button',{name:'48 front, 12 rear'}).click();assert.deepEqual(await c.evaluate(e=>e.value),{front:48,rear:12});assert.equal(await c.locator('output').textContent(),'48 / 12 = 4.000');await c.getByRole('button',{name:'32 front, 28 rear'}).click();assert.deepEqual(await c.evaluate(e=>e.value),{front:32,rear:28})
+ },
+'gear-jump-comparison':async(p,c)=>{
+ assert.equal(await c.locator('output').textContent(),'-10.53%');await c.getByRole('button',{name:'Reverse comparison'}).click();assert.equal(await c.locator('output').textContent(),'+11.76%');await c.getByRole('combobox',{name:'To rear teeth'}).selectOption('19');assert.equal(await c.locator('output').textContent(),'0.00%')
+ },
+ 'cadence-speed-calculator':async(p,c)=>{
+ assert.equal(await c.locator('output').textContent(),'20.16 km/h');await c.getByRole('slider',{name:'Example cadence (RPM)'}).press('Home');assert.equal(await c.locator('output').textContent(),'0.00 km/h');await c.getByRole('slider',{name:'Example cadence (RPM)'}).press('End');assert.equal(await c.locator('output').textContent(),'37.80 km/h')
+ },
+ 'chainring-inventory':async(p,c)=>{
+ await c.getByRole('button',{name:'Add one ring'}).click();assert.deepEqual(await c.evaluate(e=>e.value),[{teeth:32,quantity:1},{teeth:42,quantity:3}]);await c.getByRole('button',{name:'Remove one 32T ring'}).click();assert.deepEqual(await c.evaluate(e=>e.value),[{teeth:42,quantity:3}]);await c.getByRole('button',{name:'Undo inventory change'}).click();assert.deepEqual(await c.evaluate(e=>e.value),[{teeth:32,quantity:1},{teeth:42,quantity:3}])
  }
 };
