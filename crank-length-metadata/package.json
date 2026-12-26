@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-crank-length-metadata",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Record an example crank-length catalog value.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "crank-length-metadata"
+  },
+  "exports": {
+    ".": "./crank-length-metadata.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "crank-length-metadata.js",
+    "crank-length-metadata.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
