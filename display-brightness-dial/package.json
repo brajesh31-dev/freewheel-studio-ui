@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-display-brightness-dial",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Adjust a preview's brightness with a physical dial.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "display-brightness-dial"
+  },
+  "exports": {
+    ".": "./display-brightness-dial.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "display-brightness-dial.js",
+    "display-brightness-dial.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
