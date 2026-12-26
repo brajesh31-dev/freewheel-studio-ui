@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-gear-preset-select",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Select one of three stored mathematical ratio examples.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "gear-preset-select"
+  },
+  "exports": {
+    ".": "./gear-preset-select.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "gear-preset-select.js",
+    "gear-preset-select.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
