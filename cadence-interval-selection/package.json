@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-cadence-interval-selection",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Select a simulated cadence interval.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "cadence-interval-selection"
+  },
+  "exports": {
+    ".": "./cadence-interval-selection.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "cadence-interval-selection.js",
+    "cadence-interval-selection.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
