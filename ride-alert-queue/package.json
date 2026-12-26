@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-ride-alert-queue",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Dismiss and recover local display notices.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "ride-alert-queue"
+  },
+  "exports": {
+    ".": "./ride-alert-queue.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "ride-alert-queue.js",
+    "ride-alert-queue.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
