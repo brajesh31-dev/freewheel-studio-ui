@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-clock-format-switch",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Display the same example time in 12- or 24-hour format.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "clock-format-switch"
+  },
+  "exports": {
+    ".": "./clock-format-switch.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "clock-format-switch.js",
+    "clock-format-switch.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
