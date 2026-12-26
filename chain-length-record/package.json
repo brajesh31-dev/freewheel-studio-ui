@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-chain-length-record",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Store a sample chain link count and record label.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "chain-length-record"
+  },
+  "exports": {
+    ".": "./chain-length-record.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "chain-length-record.js",
+    "chain-length-record.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
