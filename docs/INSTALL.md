@@ -25,5 +25,14 @@ After release, configure the @brajesh31-dev scope to use https://npm.pkg.github.
 | Heart Rate Display Preference | npm install @brajesh31-dev/freewheel-heart-rate-display-preference |
 | Route Unit Selector | npm install @brajesh31-dev/freewheel-route-unit-selector |
 | Clock Format Switch | npm install @brajesh31-dev/freewheel-clock-format-switch |
+| Display Brightness Dial | npm install @brajesh31-dev/freewheel-display-brightness-dial |
+| Display Contrast Meter | npm install @brajesh31-dev/freewheel-display-contrast-meter |
+| Ride Screen Carousel | npm install @brajesh31-dev/freewheel-ride-screen-carousel |
+| Metric Visibility Tray | npm install @brajesh31-dev/freewheel-metric-visibility-tray |
+| Metric Order Editor | npm install @brajesh31-dev/freewheel-metric-order-editor |
+| Handlebar Display Layout | npm install @brajesh31-dev/freewheel-handlebar-display-layout |
+| Quick Action Strip | npm install @brajesh31-dev/freewheel-quick-action-strip |
+| Ride Alert Queue | npm install @brajesh31-dev/freewheel-ride-alert-queue |
+| Cockpit Settings Review | npm install @brajesh31-dev/freewheel-cockpit-settings-review |
 
 Umbrella: npm install @brajesh31-dev/freewheel-studio-ui
