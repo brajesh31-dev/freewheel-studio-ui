@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-cadence-speed-calculator",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Calculate an ideal mathematical speed from example inputs.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "cadence-speed-calculator"
+  },
+  "exports": {
+    ".": "./cadence-speed-calculator.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "cadence-speed-calculator.js",
+    "cadence-speed-calculator.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
