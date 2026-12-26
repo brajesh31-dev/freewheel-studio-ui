@@ -34,5 +34,14 @@ After release, configure the @brajesh31-dev scope to use https://npm.pkg.github.
 | Quick Action Strip | npm install @brajesh31-dev/freewheel-quick-action-strip |
 | Ride Alert Queue | npm install @brajesh31-dev/freewheel-ride-alert-queue |
 | Cockpit Settings Review | npm install @brajesh31-dev/freewheel-cockpit-settings-review |
+| Chainring Count | npm install @brajesh31-dev/freewheel-chainring-count |
+| Cassette Tooth Picker | npm install @brajesh31-dev/freewheel-cassette-tooth-picker |
+| Gear Development Calculator | npm install @brajesh31-dev/freewheel-gear-development-calculator |
+| Gear Ratio Comparison | npm install @brajesh31-dev/freewheel-gear-ratio-comparison |
+| Gear Range Chart | npm install @brajesh31-dev/freewheel-gear-range-chart |
+| Gear Pair Matrix | npm install @brajesh31-dev/freewheel-gear-pair-matrix |
+| Gear Jump Comparison | npm install @brajesh31-dev/freewheel-gear-jump-comparison |
+| Cadence-Speed Calculator | npm install @brajesh31-dev/freewheel-cadence-speed-calculator |
+| Chainring Inventory | npm install @brajesh31-dev/freewheel-chainring-inventory |
 
 Umbrella: npm install @brajesh31-dev/freewheel-studio-ui
