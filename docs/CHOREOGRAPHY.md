@@ -32,3 +32,12 @@
 | Quick Action Strip | Original three-key steel housing, cobalt keycap and yellow lever | Key movement and lever angle reflect the actual local action. |
 | Ride Alert Queue | Original bicycle bell, enamel notice flag and latch | Flag opens as notices remain and closes when queue is empty. |
 | Cockpit Settings Review | Original fold-open clipboard, cobalt inspection stamp and silver clasp | Draft and applied states alter the clipboard mark and stamp position. |
+| Chainring Count | Original silver ring, smaller cobalt ring and anodized fastener | Additional rings assemble and separate reversibly according to selection. |
+| Cassette Tooth Picker | Original cassette assembly, isolated sprocket and cobalt lockring | The sprocket scale and rotations follow the catalog selection. |
+| Gear Development Calculator | Original spoked wheel, measurement bar and chainring | Wheel rotation and ruler label reflect the exact computed development. |
+| Gear Ratio Comparison | Original large and small silver chainrings and comparison beam | Comparator tilts to the higher numerical ratio and reverses on swap. |
+| Gear Range Chart | Original cassette, enamel measuring rails and marker clamp | Actual ratio bars change width and clamp responds to the range. |
+| Gear Pair Matrix | Original steel parts tray, silver front ring and cobalt rear cog | The two rings rotate to the selected row and column. |
+| Gear Jump Comparison | Original sprocket stack, graduated enamel dial, yellow hinged arrow | The gauge indicator swings with the exact percentage change. |
+| Cadence-Speed Calculator | Original crank, cycling computer and road wheel | Wheel and crank respond to values and the LCD shows the derived speed. |
+| Chainring Inventory | Original perforated workshop board, silver ring and label plate | Inventory rings appear on the board and reflect actual distinct entries. |
