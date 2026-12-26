@@ -17,3 +17,9 @@
 | Trip Odometer | Original twin-window trip meter, wheel hub and mechanical control button | Actual stored distance drives both odometer windows and hub movement. |
 | Trip Reset Dialog | Original trip monitor, yellow hinged cap and reset button | Cap opening indicates confirmation mode and display resets only after approval. |
 | Digital Speed Stepper | LCD bicycle computer, industrial increment rocker and metal wheel | LCD digits and metallic wheel reflect the exact speed selection. |
+| Ride Goal Range | Original brushed rail, yellow markers and lakeside path photography | The markers move along the rail according to the exact limits. |
+| Cadence Interval Selection | Original steel dial, yellow pointer and blue pedal crank | The gauge pointer rotates with the selected limits. |
+| Effort Label Picker | Original blue bicycle photograph, enamel label and workshop stamp | The selected label appears on the plate with a stamp animation. |
+| Heart Rate Display Preference | Original enamel sensor display, steel badge and cobalt mount | The digital display and badge reflect the chosen visibility preference. |
+| Route Unit Selector | Original mechanical selector, reversible metal ruler and direction sign | The sign updates and selector changes position as units change. |
+| Clock Format Switch | Original enamel clock housing, steel toggle and bicycle bell | The digital face and switch respond only to the actual format choice. |
