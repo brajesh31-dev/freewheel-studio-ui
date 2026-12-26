@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-handlebar-display-layout",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Choose a visual arrangement of example display and accessory.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "handlebar-display-layout"
+  },
+  "exports": {
+    ".": "./handlebar-display-layout.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "handlebar-display-layout.js",
+    "handlebar-display-layout.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
