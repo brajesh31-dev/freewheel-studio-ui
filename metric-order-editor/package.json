@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-metric-order-editor",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Reorder a set of three display metrics.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "metric-order-editor"
+  },
+  "exports": {
+    ".": "./metric-order-editor.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "metric-order-editor.js",
+    "metric-order-editor.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
