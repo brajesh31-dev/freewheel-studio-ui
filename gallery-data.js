@@ -270,5 +270,110 @@ export const ITEMS=[
     "category": "DRIVETRAIN",
     "description": "Maintain an example inventory of chainring sizes and quantities.",
     "version": 1
+  },
+  {
+    "slug": "cassette-inventory",
+    "title": "Cassette Inventory",
+    "category": "DRIVETRAIN",
+    "description": "Allocate and release quantities from three illustrative stock bins.",
+    "version": 1
+  },
+  {
+    "slug": "ratio-bookmark",
+    "title": "Ratio Bookmark",
+    "category": "DRIVETRAIN",
+    "description": "Bookmark mathematical ratio examples.",
+    "version": 1
+  },
+  {
+    "slug": "transmission-configuration",
+    "title": "Transmission Configuration",
+    "category": "DRIVETRAIN",
+    "description": "Edit catalog metadata and toggle an exploded visual preview.",
+    "version": 1
+  },
+  {
+    "slug": "front-ring-stepper",
+    "title": "Front Ring Stepper",
+    "category": "DRIVETRAIN",
+    "description": "Enter a bounded front ring tooth count.",
+    "version": 1
+  },
+  {
+    "slug": "rear-cog-stepper",
+    "title": "Rear Cog Stepper",
+    "category": "DRIVETRAIN",
+    "description": "Browse discrete rear cog catalog sizes with filtering.",
+    "version": 1
+  },
+  {
+    "slug": "gear-sequence-editor",
+    "title": "Gear Sequence Editor",
+    "category": "DRIVETRAIN",
+    "description": "Edit a sequence of four independent catalog gear sizes.",
+    "version": 1
+  },
+  {
+    "slug": "gear-preset-select",
+    "title": "Gear Preset Select",
+    "category": "DRIVETRAIN",
+    "description": "Select one of three stored mathematical ratio examples.",
+    "version": 1
+  },
+  {
+    "slug": "gear-preset-name",
+    "title": "Gear Preset Name",
+    "category": "DRIVETRAIN",
+    "description": "Edit and save a local preset name with draft isolation.",
+    "version": 1
+  },
+  {
+    "slug": "gear-preset-review",
+    "title": "Gear Preset Review",
+    "category": "DRIVETRAIN",
+    "description": "Review a pair of example gear counts before applying.",
+    "version": 1
+  },
+  {
+    "slug": "gear-ratio-export",
+    "title": "Gear Ratio Export",
+    "category": "DRIVETRAIN",
+    "description": "Download an exact CSV or JSON sample ratio file.",
+    "version": 1
+  },
+  {
+    "slug": "crank-length-metadata",
+    "title": "Crank Length Metadata",
+    "category": "DRIVETRAIN",
+    "description": "Record an example crank-length catalog value.",
+    "version": 1
+  },
+  {
+    "slug": "pedal-type-picker",
+    "title": "Pedal Type Picker",
+    "category": "DRIVETRAIN",
+    "description": "Choose a sample pedal category.",
+    "version": 1
+  },
+  {
+    "slug": "drivetrain-label",
+    "title": "Drivetrain Label",
+    "category": "DRIVETRAIN",
+    "description": "Build a sample drivetrain inventory label.",
+    "version": 1
+  },
+  {
+    "slug": "drive-type-toggle",
+    "title": "Drive Type Toggle",
+    "category": "DRIVETRAIN",
+    "description": "Select a sample chain or belt drive category.",
+    "version": 1
+  },
+  {
+    "slug": "sprocket-photo-compare",
+    "title": "Sprocket Photo Compare",
+    "category": "DRIVETRAIN",
+    "description": "Compare two different original sprocket photographs.",
+    "version": 1
   }
 ];
