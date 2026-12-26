@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-ratio-bookmark",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Bookmark mathematical ratio examples.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "ratio-bookmark"
+  },
+  "exports": {
+    ".": "./ratio-bookmark.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "ratio-bookmark.js",
+    "ratio-bookmark.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
