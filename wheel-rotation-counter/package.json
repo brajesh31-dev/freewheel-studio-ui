@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-wheel-rotation-counter",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Count simulated rotations with reversible wheel motion.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "wheel-rotation-counter"
+  },
+  "exports": {
+    ".": "./wheel-rotation-counter.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "wheel-rotation-counter.js",
+    "wheel-rotation-counter.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
