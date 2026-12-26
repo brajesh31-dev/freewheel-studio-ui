@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-drive-type-toggle",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Select a sample chain or belt drive category.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "drive-type-toggle"
+  },
+  "exports": {
+    ".": "./drive-type-toggle.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "drive-type-toggle.js",
+    "drive-type-toggle.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
