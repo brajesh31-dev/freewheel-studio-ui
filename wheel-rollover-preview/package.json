@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-wheel-rollover-preview",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Visualize mathematical rolling distance as a movable wheel.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "wheel-rollover-preview"
+  },
+  "exports": {
+    ".": "./wheel-rollover-preview.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "wheel-rollover-preview.js",
+    "wheel-rollover-preview.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
