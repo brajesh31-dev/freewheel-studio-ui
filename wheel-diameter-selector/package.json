@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-wheel-diameter-selector",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Choose an illustrative catalog rim diameter.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "wheel-diameter-selector"
+  },
+  "exports": {
+    ".": "./wheel-diameter-selector.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "wheel-diameter-selector.js",
+    "wheel-diameter-selector.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
