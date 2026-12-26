@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-gear-preset-name",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Edit and save a local preset name with draft isolation.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "gear-preset-name"
+  },
+  "exports": {
+    ".": "./gear-preset-name.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "gear-preset-name.js",
+    "gear-preset-name.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
