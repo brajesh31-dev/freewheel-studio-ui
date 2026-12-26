@@ -32,3 +32,12 @@
 | 28 | [Quick Action Strip](../quick-action-strip/) | COCKPIT | Perform three bounded local cockpit actions. |
 | 29 | [Ride Alert Queue](../ride-alert-queue/) | COCKPIT | Dismiss and recover local display notices. |
 | 30 | [Cockpit Settings Review](../cockpit-settings-review/) | COCKPIT | Review staged settings before applying them locally. |
+| 31 | [Chainring Count](../chainring-count/) | DRIVETRAIN | Describe the number of rings in a sample inventory. |
+| 32 | [Cassette Tooth Picker](../cassette-tooth-picker/) | DRIVETRAIN | Choose an illustrative sprocket tooth count. |
+| 33 | [Gear Development Calculator](../gear-development-calculator/) | DRIVETRAIN | Calculate ideal distance per crank revolution from example values. |
+| 34 | [Gear Ratio Comparison](../gear-ratio-comparison/) | DRIVETRAIN | Compare two independently entered gear ratios. |
+| 35 | [Gear Range Chart](../gear-range-chart/) | DRIVETRAIN | Plot the ratios in an illustrative sprocket range. |
+| 36 | [Gear Pair Matrix](../gear-pair-matrix/) | DRIVETRAIN | Choose from 16 mathematical front/rear gear combinations. |
+| 37 | [Gear Jump Comparison](../gear-jump-comparison/) | DRIVETRAIN | Compare the percentage ratio change between two rear tooth counts. |
+| 38 | [Cadence-Speed Calculator](../cadence-speed-calculator/) | DRIVETRAIN | Calculate an ideal mathematical speed from example inputs. |
+| 39 | [Chainring Inventory](../chainring-inventory/) | DRIVETRAIN | Maintain an example inventory of chainring sizes and quantities. |
