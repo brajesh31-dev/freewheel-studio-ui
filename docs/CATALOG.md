@@ -23,3 +23,12 @@
 | 19 | [Heart Rate Display Preference](../heart-rate-display-preference/) | COCKPIT | Choose how a manually entered example reading is displayed. |
 | 20 | [Route Unit Selector](../route-unit-selector/) | COCKPIT | Convert a local route distance without altering its canonical value. |
 | 21 | [Clock Format Switch](../clock-format-switch/) | COCKPIT | Display the same example time in 12- or 24-hour format. |
+| 22 | [Display Brightness Dial](../display-brightness-dial/) | COCKPIT | Adjust a preview's brightness with a physical dial. |
+| 23 | [Display Contrast Meter](../display-contrast-meter/) | COCKPIT | Check the contrast ratio of two user-selected display colors. |
+| 24 | [Ride Screen Carousel](../ride-screen-carousel/) | COCKPIT | Switch between three example display screens. |
+| 25 | [Metric Visibility Tray](../metric-visibility-tray/) | COCKPIT | Choose which metrics appear in a local display. |
+| 26 | [Metric Order Editor](../metric-order-editor/) | COCKPIT | Reorder a set of three display metrics. |
+| 27 | [Handlebar Display Layout](../handlebar-display-layout/) | COCKPIT | Choose a visual arrangement of example display and accessory. |
+| 28 | [Quick Action Strip](../quick-action-strip/) | COCKPIT | Perform three bounded local cockpit actions. |
+| 29 | [Ride Alert Queue](../ride-alert-queue/) | COCKPIT | Dismiss and recover local display notices. |
+| 30 | [Cockpit Settings Review](../cockpit-settings-review/) | COCKPIT | Review staged settings before applying them locally. |
