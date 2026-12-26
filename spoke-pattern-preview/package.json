@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-spoke-pattern-preview",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Switch between decorative geometric spoke graphics.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "spoke-pattern-preview"
+  },
+  "exports": {
+    ".": "./spoke-pattern-preview.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "spoke-pattern-preview.js",
+    "spoke-pattern-preview.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
