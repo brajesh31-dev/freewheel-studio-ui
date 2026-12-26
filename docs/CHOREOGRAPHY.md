@@ -23,3 +23,12 @@
 | Heart Rate Display Preference | Original enamel sensor display, steel badge and cobalt mount | The digital display and badge reflect the chosen visibility preference. |
 | Route Unit Selector | Original mechanical selector, reversible metal ruler and direction sign | The sign updates and selector changes position as units change. |
 | Clock Format Switch | Original enamel clock housing, steel toggle and bicycle bell | The digital face and switch respond only to the actual format choice. |
+| Display Brightness Dial | Original blue enamel dial, knurled steel knob and bicycle lamp | The knob rotates and lamp preview dims in both directions. |
+| Display Contrast Meter | Original LCD monitor, grayscale chart and brushed adjustment lever | The monitor uses the chosen colors and the lever reflects threshold status. |
+| Ride Screen Carousel | Three original enamel cycling-screen props | The physical screen modules slide back and forth according to the selection. |
+| Metric Visibility Tray | Original recessed steel tray, cobalt metric tile and yellow pull strap | Tiles slide into the recessed storage state as metrics are hidden. |
+| Metric Order Editor | Original enamel rail, cobalt clip-on metric chip and knurled grip | The physical rack and DOM order both update to the same sequence. |
+| Handlebar Display Layout | Original black road handlebar, cobalt computer and brushed accessory bracket | The display moves between three positions and accessory bracket appears on selection. |
+| Quick Action Strip | Original three-key steel housing, cobalt keycap and yellow lever | Key movement and lever angle reflect the actual local action. |
+| Ride Alert Queue | Original bicycle bell, enamel notice flag and latch | Flag opens as notices remain and closes when queue is empty. |
+| Cockpit Settings Review | Original fold-open clipboard, cobalt inspection stamp and silver clasp | Draft and applied states alter the clipboard mark and stamp position. |
