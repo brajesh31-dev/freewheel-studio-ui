@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-gear-range-chart",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Plot the ratios in an illustrative sprocket range.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "gear-range-chart"
+  },
+  "exports": {
+    ".": "./gear-range-chart.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "gear-range-chart.js",
+    "gear-range-chart.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
