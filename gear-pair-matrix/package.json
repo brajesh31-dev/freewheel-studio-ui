@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-gear-pair-matrix",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Choose from 16 mathematical front/rear gear combinations.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "gear-pair-matrix"
+  },
+  "exports": {
+    ".": "./gear-pair-matrix.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "gear-pair-matrix.js",
+    "gear-pair-matrix.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
