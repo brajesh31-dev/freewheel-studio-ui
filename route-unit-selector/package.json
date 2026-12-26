@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-route-unit-selector",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Convert a local route distance without altering its canonical value.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "route-unit-selector"
+  },
+  "exports": {
+    ".": "./route-unit-selector.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "route-unit-selector.js",
+    "route-unit-selector.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
