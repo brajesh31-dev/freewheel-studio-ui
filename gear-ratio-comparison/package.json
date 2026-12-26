@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-gear-ratio-comparison",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Compare two independently entered gear ratios.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "gear-ratio-comparison"
+  },
+  "exports": {
+    ".": "./gear-ratio-comparison.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "gear-ratio-comparison.js",
+    "gear-ratio-comparison.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
