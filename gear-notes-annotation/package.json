@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-gear-notes-annotation",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Attach local notes to selectable photo markers.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "gear-notes-annotation"
+  },
+  "exports": {
+    ".": "./gear-notes-annotation.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "gear-notes-annotation.js",
+    "gear-notes-annotation.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
