@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-rim-depth-comparison",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Compare two example rim-depth measurements.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "rim-depth-comparison"
+  },
+  "exports": {
+    ".": "./rim-depth-comparison.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "rim-depth-comparison.js",
+    "rim-depth-comparison.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
