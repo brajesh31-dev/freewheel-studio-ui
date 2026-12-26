@@ -56,3 +56,24 @@
 | Drivetrain Label | Original enamel blank plate, chainring charm and yellow strap | The label changes text and status color while the strap reacts to reserved state. |
 | Drive Type Toggle | Original chain loop, toothed belt and cobalt lever | The chain and belt exchange with reversible opacity and position movement. |
 | Sprocket Photo Compare | Two original detailed sprocket images and cobalt inspection frame | The split reveals genuine portions of both photographs. |
+| Gear Assembly Tabs | Original crankset, silver cassette, and steel chain loop | The active tab shows its own photograph and description. |
+| Chain Wear Record | Original metal gauge, short chain and blank inspection card | Gauge angle and card value follow the latest stored observation. |
+| Chain Length Record | Original steel chain loop, mechanical tally counter and yellow clamp marker | Counter shows exact count and marker moves for the record type. |
+| Lubrication Log | Original unlabeled oil bottle, chain segment and blank yellow date tag | Tag displays the latest recorded date; no real servicing actions. |
+| Drivetrain Service History | Original blue binder, clipped blank record sheet and metal badge | A selected record draws the sheet out of the binder. |
+| Gear Notes Annotation | Original clipboard, silver chainring and cobalt pencil | Selected marker highlights the corresponding spot; saved note remains plain text. |
+| Wheel Diameter Selector | Original black spoked wheel, cobalt measurement rail and yellow tag | The wheel scales relative to selected metadata and tag shows exact diameter. |
+| Tire Width Metadata | Original black tread slice, steel caliper and cobalt rim cross-section | Tread width changes visually and the value appears on the caliper. |
+| Wheel Circumference Calculator | Original wheel with yellow reflector, rolled tape measure and marker | Wheel scales and tape label updates based on geometry. |
+| Wheel Rotation Counter | Original spoked wheel with reflector, mechanical tally counter and cobalt lever | Wheel spins forward or backward according to count and display shows exact tally. |
+| Wheel Rollover Preview | Original spoked road wheel, short concrete track and blue starting flag | Wheel moves and rotates forward and backward with the slider. |
+| Rim Material Picker | Three original realistic rim section cutaway images | Selected material lifts from its tile and is reflected in the form. |
+| Wheel Finish Swatches | Three original silver, black and cobalt wheel images | The selected wheel crossfades in and reverses when another finish is selected. |
+| Hub Type Selector | Three separate original hub photographs | Selected hub rises from its product tray. |
+| Spoke Count Stepper | Original wheel hub, steel spoke bundle and cobalt tally counter | Procedural spoke visualization redraws the exact count behind the physical hub. |
+| Spoke Pattern Preview | Original bare wheel rim, silver hub and cobalt spoke | Procedural decorative lines change orientation and count while the real parts stay visible. |
+| Rim Depth Comparison | Two original separate rim section profiles and comparator gauge | Profile illustration scales and numeric labels update with input. |
+| Tire Label Editor | Original tire segment, enamel label plate and yellow clip | Label rises for draft state and displays the current preview as plain text. |
+| Tire Photo Attachment | Original tire photograph, steel clip and inspection camera | The photo replaces the original example with selected local image and clip moves. |
+| Tire Pressure Unit Converter | Original steel gauge, cobalt conversion ruler and yellow selector knob | The selected display unit changes the gauge readout and physical selector angle. |
+| Pressure Reading Logger | Original steel pressure gauge, cobalt blank record card and steel binder ring | The record card displays the latest stored reading without interpreting it. |
