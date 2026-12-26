@@ -66,5 +66,32 @@ export const behaviors={
  },
  'clock-format-switch':async(p,c)=>{
  await c.getByRole('switch',{name:'24-hour format'}).uncheck();assert.deepEqual(await c.evaluate(e=>e.value),{minutes:810,format:'12'});assert.equal(await c.locator('output').textContent(),'1:30 PM');await c.getByLabel('Example local time').fill('00:00');await c.getByLabel('Example local time').press('Tab');assert.equal(await c.locator('output').textContent(),'12:00 AM')
+ },
+'display-brightness-dial':async(p,c)=>{
+ await c.getByRole('button',{name:'Dim',exact:true}).click();assert.equal(await c.evaluate(e=>e.value),25);await c.getByRole('slider',{name:'Brightness (%)'}).press('End');assert.equal(await c.evaluate(e=>e.value),100);await c.getByRole('slider',{name:'Brightness (%)'}).press('Home');assert.equal(await c.evaluate(e=>e.value),10)
+ },
+ 'display-contrast-meter':async(p,c)=>{
+ await c.getByLabel('Text',{exact:true}).fill('#000000');await c.getByLabel('Background',{exact:true}).fill('#ffffff');assert.equal(await c.locator('output').textContent(),'21.00:1');await c.getByRole('button',{name:'Swap colors'}).click();assert.deepEqual(await c.evaluate(e=>e.value),{foreground:'#ffffff',background:'#000000'});assert.equal(await c.locator('output').textContent(),'21.00:1')
+ },
+ 'ride-screen-carousel':async(p,c)=>{
+ await c.getByRole('button',{name:'Previous screen'}).click();assert.equal(await c.evaluate(e=>e.value),'interval');await c.getByRole('button',{name:'Next screen'}).click();assert.equal(await c.evaluate(e=>e.value),'speed');await c.getByRole('button',{name:'Route',exact:true}).click();await c.getByRole('button',{name:'Route',exact:true}).press('ArrowRight');assert.equal(await c.evaluate(e=>e.value),'interval')
+ },
+'metric-visibility-tray':async(p,c)=>{
+ await c.getByRole('checkbox',{name:'Cadence'}).check();assert.deepEqual(await c.evaluate(e=>e.value),['speed','distance','cadence']);await c.getByRole('button',{name:'Hide all'}).click();assert.deepEqual(await c.evaluate(e=>e.value),[]);await c.getByRole('button',{name:'Show all'}).click();assert.deepEqual(await c.evaluate(e=>e.value),['speed','distance','cadence'])
+ },
+ 'metric-order-editor':async(p,c)=>{
+ await c.getByRole('button',{name:'Move Cadence up'}).click();assert.deepEqual(await c.evaluate(e=>e.value),['Speed','Cadence','Distance']);await c.getByRole('button',{name:'Move Cadence up'}).click();assert.deepEqual(await c.evaluate(e=>e.value),['Cadence','Speed','Distance']);await c.getByRole('button',{name:'Undo reorder'}).click();assert.deepEqual(await c.evaluate(e=>e.value),['Speed','Cadence','Distance'])
+ },
+ 'handlebar-display-layout':async(p,c)=>{
+ await c.getByRole('radio',{name:'Left'}).check();await c.getByRole('checkbox',{name:'Show accessory bracket'}).check();assert.deepEqual(await c.evaluate(e=>e.value),{position:'left',accessory:true});await c.getByRole('radio',{name:'Right'}).check();assert.deepEqual(await c.evaluate(e=>e.value),{position:'right',accessory:true})
+ },
+'quick-action-strip':async(p,c)=>{
+ await c.getByRole('button',{name:'Mark',exact:true}).click();await c.getByRole('button',{name:'Screen',exact:true}).click();await c.getByRole('button',{name:'Mute',exact:true}).click();assert.deepEqual(await c.evaluate(e=>e.value),{markers:1,screen:'route',muted:true});await c.getByRole('button',{name:'Undo action'}).click();assert.deepEqual(await c.evaluate(e=>e.value),{markers:1,screen:'route',muted:false})
+ },
+ 'ride-alert-queue':async(p,c)=>{
+ await c.getByRole('button',{name:'Dismiss Route note available'}).click();assert.deepEqual(await c.evaluate(e=>e.value),['review','saved']);await c.getByRole('button',{name:'Undo dismissal'}).click();assert.deepEqual(await c.evaluate(e=>e.value),['note','review','saved'])
+ },
+ 'cockpit-settings-review':async(p,c)=>{
+ await c.getByRole('combobox',{name:'Distance display'}).selectOption('mi');assert.deepEqual(await c.evaluate(e=>e.value),{units:'km',format:'24',sound:false});await c.getByRole('button',{name:'Review changes'}).click();await c.getByRole('button',{name:'Cancel',exact:true}).click();assert.equal((await c.evaluate(e=>e.value)).units,'km');await c.getByRole('button',{name:'Review changes'}).click();await c.getByRole('button',{name:'Apply changes'}).click();assert.equal((await c.evaluate(e=>e.value)).units,'mi');await c.getByRole('button',{name:'Undo applied changes'}).click();assert.equal((await c.evaluate(e=>e.value)).units,'km')
  }
 };
