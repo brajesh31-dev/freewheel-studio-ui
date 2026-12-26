@@ -1,0 +1,9 @@
+const art=n=>new URL('./art/'+n+'.webp',import.meta.url).href;
+const MATERIALS=[['aluminium','Aluminium'],['carbon','Carbon composite'],['steel','Steel']];
+export class FreewheelRimMaterialPicker extends HTMLElement{
+ static formAssociated=true;static observedAttributes=['disabled'];#form;#v='aluminium';
+ constructor(){super();this.#form=this.attachInternals();let s=this.attachShadow({mode:'open'});s.innerHTML=`<link rel="stylesheet" href="${new URL('./rim-material-picker.css?v=1',import.meta.url)}"><section class="materialwork"><p class="serial">WHEEL / 066</p><h2>Rim material catalog</h2><fieldset><legend>Choose sample material</legend><div class="samples">${MATERIALS.map(([id,title])=>`<label><div class="material"><img src="${art(id)}" alt=""></div><span><input type="radio" name="material" value="${id}">${title}</span></label>`).join('')}</div></fieldset><output aria-live="polite"></output><small>Original illustrated material samples; no structural or performance recommendation.</small></section>`;for(let i of s.querySelectorAll('input'))i.onchange=()=>{if(i.checked){this.value=i.value;this.dispatchEvent(new Event('change',{bubbles:true,composed:true}))}}}
+ get value(){return this.#v}set value(v){if(MATERIALS.some(x=>x[0]===v)){this.#v=v;this.#paint()}}connectedCallback(){this.#paint()}attributeChangedCallback(){if(this.shadowRoot)this.#paint()}formDisabledCallback(){this.#paint()}formResetCallback(){this.value='aluminium'}formStateRestoreCallback(v){this.value=v}
+ #paint(){let s=this.shadowRoot,v=this.value,d=this.hasAttribute('disabled')||this.matches(':disabled');for(let i of s.querySelectorAll('input')){i.checked=i.value===v;i.disabled=d}s.querySelector('output').textContent=MATERIALS.find(x=>x[0]===v)[1];this.#form.setFormValue(v)}
+}
+if(!customElements.get('freewheel-rim-material-picker'))customElements.define('freewheel-rim-material-picker',FreewheelRimMaterialPicker);
