@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-ride-goal-range",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Choose a constrained distance range for a local ride plan.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "ride-goal-range"
+  },
+  "exports": {
+    ".": "./ride-goal-range.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "ride-goal-range.js",
+    "ride-goal-range.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
