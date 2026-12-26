@@ -58,5 +58,26 @@ After release, configure the @brajesh31-dev scope to use https://npm.pkg.github.
 | Drivetrain Label | npm install @brajesh31-dev/freewheel-drivetrain-label |
 | Drive Type Toggle | npm install @brajesh31-dev/freewheel-drive-type-toggle |
 | Sprocket Photo Compare | npm install @brajesh31-dev/freewheel-sprocket-photo-compare |
+| Gear Assembly Tabs | npm install @brajesh31-dev/freewheel-gear-assembly-tabs |
+| Chain Wear Record | npm install @brajesh31-dev/freewheel-chain-wear-record |
+| Chain Length Record | npm install @brajesh31-dev/freewheel-chain-length-record |
+| Lubrication Log | npm install @brajesh31-dev/freewheel-lubrication-log |
+| Drivetrain Service History | npm install @brajesh31-dev/freewheel-drivetrain-service-history |
+| Gear Notes Annotation | npm install @brajesh31-dev/freewheel-gear-notes-annotation |
+| Wheel Diameter Selector | npm install @brajesh31-dev/freewheel-wheel-diameter-selector |
+| Tire Width Metadata | npm install @brajesh31-dev/freewheel-tire-width-metadata |
+| Wheel Circumference Calculator | npm install @brajesh31-dev/freewheel-wheel-circumference-calculator |
+| Wheel Rotation Counter | npm install @brajesh31-dev/freewheel-wheel-rotation-counter |
+| Wheel Rollover Preview | npm install @brajesh31-dev/freewheel-wheel-rollover-preview |
+| Rim Material Picker | npm install @brajesh31-dev/freewheel-rim-material-picker |
+| Wheel Finish Swatches | npm install @brajesh31-dev/freewheel-wheel-finish-swatches |
+| Hub Type Selector | npm install @brajesh31-dev/freewheel-hub-type-selector |
+| Spoke Count Stepper | npm install @brajesh31-dev/freewheel-spoke-count-stepper |
+| Spoke Pattern Preview | npm install @brajesh31-dev/freewheel-spoke-pattern-preview |
+| Rim Depth Comparison | npm install @brajesh31-dev/freewheel-rim-depth-comparison |
+| Tire Label Editor | npm install @brajesh31-dev/freewheel-tire-label-editor |
+| Tire Photo Attachment | npm install @brajesh31-dev/freewheel-tire-photo-attachment |
+| Tire Pressure Unit Converter | npm install @brajesh31-dev/freewheel-tire-pressure-unit-converter |
+| Pressure Reading Logger | npm install @brajesh31-dev/freewheel-pressure-reading-logger |
 
 Umbrella: npm install @brajesh31-dev/freewheel-studio-ui
