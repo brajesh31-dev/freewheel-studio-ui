@@ -1,0 +1,9 @@
+const art=n=>new URL('./art/'+n+'.webp',import.meta.url).href;
+const TYPES=[['flat','Flat platform'],['clipless','Clipless'],['folding','Folding']];
+export class FreewheelPedalTypePicker extends HTMLElement{
+ static formAssociated=true;static observedAttributes=['disabled'];#form;#v='flat';
+ constructor(){super();this.#form=this.attachInternals();let s=this.attachShadow({mode:'open'});s.innerHTML=`<link rel="stylesheet" href="${new URL('./pedal-type-picker.css?v=1',import.meta.url)}"><section class="pedalwork"><p class="serial">DRIVETRAIN / 051</p><h2>Pedal catalog type</h2><fieldset><legend>Select an illustrative item category</legend><div class="pedals">${TYPES.map(([id,name])=>`<label><div><img src="${art(id)}" alt=""></div><span><input type="radio" name="type" value="${id}">${name}</span></label>`).join('')}</div></fieldset><output aria-live="polite"></output><small>These are catalog categories only; no compatibility or riding guidance.</small></section>`;for(let i of s.querySelectorAll('input'))i.onchange=()=>{if(i.checked){this.value=i.value;this.dispatchEvent(new Event('change',{bubbles:true,composed:true}))}}}
+ get value(){return this.#v}set value(v){if(TYPES.some(x=>x[0]===v)){this.#v=v;this.#paint()}}connectedCallback(){this.#paint()}attributeChangedCallback(){if(this.shadowRoot)this.#paint()}formDisabledCallback(){this.#paint()}formResetCallback(){this.value='flat'}formStateRestoreCallback(v){this.value=v}
+ #paint(){let s=this.shadowRoot,v=this.value,d=this.hasAttribute('disabled')||this.matches(':disabled');for(let i of s.querySelectorAll('input')){i.checked=i.value===v;i.disabled=d}s.querySelector('output').textContent=TYPES.find(x=>x[0]===v)[1];this.#form.setFormValue(v)}
+}
+if(!customElements.get('freewheel-pedal-type-picker'))customElements.define('freewheel-pedal-type-picker',FreewheelPedalTypePicker);
