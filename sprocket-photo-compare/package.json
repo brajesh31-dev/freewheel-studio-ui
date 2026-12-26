@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-sprocket-photo-compare",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Compare two different original sprocket photographs.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "sprocket-photo-compare"
+  },
+  "exports": {
+    ".": "./sprocket-photo-compare.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "sprocket-photo-compare.js",
+    "sprocket-photo-compare.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
