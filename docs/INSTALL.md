@@ -19,5 +19,11 @@ After release, configure the @brajesh31-dev scope to use https://npm.pkg.github.
 | Trip Odometer | npm install @brajesh31-dev/freewheel-trip-odometer |
 | Trip Reset Dialog | npm install @brajesh31-dev/freewheel-trip-reset-dialog |
 | Digital Speed Stepper | npm install @brajesh31-dev/freewheel-digital-speed-stepper |
+| Ride Goal Range | npm install @brajesh31-dev/freewheel-ride-goal-range |
+| Cadence Interval Selection | npm install @brajesh31-dev/freewheel-cadence-interval-selection |
+| Effort Label Picker | npm install @brajesh31-dev/freewheel-effort-label-picker |
+| Heart Rate Display Preference | npm install @brajesh31-dev/freewheel-heart-rate-display-preference |
+| Route Unit Selector | npm install @brajesh31-dev/freewheel-route-unit-selector |
+| Clock Format Switch | npm install @brajesh31-dev/freewheel-clock-format-switch |
 
 Umbrella: npm install @brajesh31-dev/freewheel-studio-ui
