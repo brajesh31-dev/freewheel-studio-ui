@@ -144,5 +144,68 @@ export const ITEMS=[
     "category": "COCKPIT",
     "description": "Display the same example time in 12- or 24-hour format.",
     "version": 1
+  },
+  {
+    "slug": "display-brightness-dial",
+    "title": "Display Brightness Dial",
+    "category": "COCKPIT",
+    "description": "Adjust a preview's brightness with a physical dial.",
+    "version": 1
+  },
+  {
+    "slug": "display-contrast-meter",
+    "title": "Display Contrast Meter",
+    "category": "COCKPIT",
+    "description": "Check the contrast ratio of two user-selected display colors.",
+    "version": 1
+  },
+  {
+    "slug": "ride-screen-carousel",
+    "title": "Ride Screen Carousel",
+    "category": "COCKPIT",
+    "description": "Switch between three example display screens.",
+    "version": 1
+  },
+  {
+    "slug": "metric-visibility-tray",
+    "title": "Metric Visibility Tray",
+    "category": "COCKPIT",
+    "description": "Choose which metrics appear in a local display.",
+    "version": 1
+  },
+  {
+    "slug": "metric-order-editor",
+    "title": "Metric Order Editor",
+    "category": "COCKPIT",
+    "description": "Reorder a set of three display metrics.",
+    "version": 1
+  },
+  {
+    "slug": "handlebar-display-layout",
+    "title": "Handlebar Display Layout",
+    "category": "COCKPIT",
+    "description": "Choose a visual arrangement of example display and accessory.",
+    "version": 1
+  },
+  {
+    "slug": "quick-action-strip",
+    "title": "Quick Action Strip",
+    "category": "COCKPIT",
+    "description": "Perform three bounded local cockpit actions.",
+    "version": 1
+  },
+  {
+    "slug": "ride-alert-queue",
+    "title": "Ride Alert Queue",
+    "category": "COCKPIT",
+    "description": "Dismiss and recover local display notices.",
+    "version": 1
+  },
+  {
+    "slug": "cockpit-settings-review",
+    "title": "Cockpit Settings Review",
+    "category": "COCKPIT",
+    "description": "Review staged settings before applying them locally.",
+    "version": 1
   }
 ];
