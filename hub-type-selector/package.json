@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-hub-type-selector",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Choose from three illustrative hub categories.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "hub-type-selector"
+  },
+  "exports": {
+    ".": "./hub-type-selector.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "hub-type-selector.js",
+    "hub-type-selector.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
