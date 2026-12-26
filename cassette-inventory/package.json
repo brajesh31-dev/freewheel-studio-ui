@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-cassette-inventory",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Allocate and release quantities from three illustrative stock bins.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "cassette-inventory"
+  },
+  "exports": {
+    ".": "./cassette-inventory.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "cassette-inventory.js",
+    "cassette-inventory.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
