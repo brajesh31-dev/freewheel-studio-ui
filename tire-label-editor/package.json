@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-tire-label-editor",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Preview, save and undo an example tire catalog label.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "tire-label-editor"
+  },
+  "exports": {
+    ".": "./tire-label-editor.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "tire-label-editor.js",
+    "tire-label-editor.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
