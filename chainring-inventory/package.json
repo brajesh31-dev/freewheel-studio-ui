@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-chainring-inventory",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Maintain an example inventory of chainring sizes and quantities.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "chainring-inventory"
+  },
+  "exports": {
+    ".": "./chainring-inventory.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "chainring-inventory.js",
+    "chainring-inventory.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
