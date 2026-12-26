@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-tire-photo-attachment",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Preview and attach a user-selected local image to a form.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "tire-photo-attachment"
+  },
+  "exports": {
+    ".": "./tire-photo-attachment.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "tire-photo-attachment.js",
+    "tire-photo-attachment.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
