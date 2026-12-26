@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-effort-label-picker",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Assign a descriptive label to a local ride entry.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "effort-label-picker"
+  },
+  "exports": {
+    ".": "./effort-label-picker.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "effort-label-picker.js",
+    "effort-label-picker.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
