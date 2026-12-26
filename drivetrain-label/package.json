@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-drivetrain-label",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Build a sample drivetrain inventory label.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "drivetrain-label"
+  },
+  "exports": {
+    ".": "./drivetrain-label.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "drivetrain-label.js",
+    "drivetrain-label.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
