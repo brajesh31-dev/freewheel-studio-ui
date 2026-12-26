@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-tire-pressure-unit-converter",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Convert a sample numeric pressure between units without changing the stored kPa.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "tire-pressure-unit-converter"
+  },
+  "exports": {
+    ".": "./tire-pressure-unit-converter.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "tire-pressure-unit-converter.js",
+    "tire-pressure-unit-converter.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
