@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-chain-wear-record",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Record user-entered example observations without interpreting them.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "chain-wear-record"
+  },
+  "exports": {
+    ".": "./chain-wear-record.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "chain-wear-record.js",
+    "chain-wear-record.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
