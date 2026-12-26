@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/freewheel-rear-cog-stepper",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Browse discrete rear cog catalog sizes with filtering.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/freewheel-studio-ui.git",
+    "directory": "rear-cog-stepper"
+  },
+  "exports": {
+    ".": "./rear-cog-stepper.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "rear-cog-stepper.js",
+    "rear-cog-stepper.css",
+    "demo.css",
+    "index.html",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
