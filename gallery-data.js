@@ -102,5 +102,47 @@ export const ITEMS=[
     "category": "COCKPIT",
     "description": "Set a bounded simulated speed with selectable increments.",
     "version": 1
+  },
+  {
+    "slug": "ride-goal-range",
+    "title": "Ride Goal Range",
+    "category": "COCKPIT",
+    "description": "Choose a constrained distance range for a local ride plan.",
+    "version": 1
+  },
+  {
+    "slug": "cadence-interval-selection",
+    "title": "Cadence Interval Selection",
+    "category": "COCKPIT",
+    "description": "Select a simulated cadence interval.",
+    "version": 1
+  },
+  {
+    "slug": "effort-label-picker",
+    "title": "Effort Label Picker",
+    "category": "COCKPIT",
+    "description": "Assign a descriptive label to a local ride entry.",
+    "version": 1
+  },
+  {
+    "slug": "heart-rate-display-preference",
+    "title": "Heart Rate Display Preference",
+    "category": "COCKPIT",
+    "description": "Choose how a manually entered example reading is displayed.",
+    "version": 1
+  },
+  {
+    "slug": "route-unit-selector",
+    "title": "Route Unit Selector",
+    "category": "COCKPIT",
+    "description": "Convert a local route distance without altering its canonical value.",
+    "version": 1
+  },
+  {
+    "slug": "clock-format-switch",
+    "title": "Clock Format Switch",
+    "category": "COCKPIT",
+    "description": "Display the same example time in 12- or 24-hour format.",
+    "version": 1
   }
 ];
