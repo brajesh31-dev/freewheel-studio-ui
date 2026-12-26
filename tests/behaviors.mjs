@@ -212,7 +212,7 @@ export const behaviors={
  await c.getByRole('button',{name:'Next count'}).click();assert.equal(await c.evaluate(e=>e.value),36);assert.equal(await c.locator('.lines i').count(),36);await c.getByRole('combobox',{name:'Catalog spoke count'}).selectOption('16');assert.equal(await c.locator('.lines i').count(),16);assert.ok(await c.getByRole('button',{name:'Previous count'}).isDisabled())
  },
 'spoke-pattern-preview':async(p,c)=>{
- await c.getByRole('radio',{name:'Clockwise fan'}).check();await c.getByRole('combobox',{name:'Graphic line count'}).selectOption('32');assert.deepEqual(await c.evaluate(e=>e.value),{pattern:'clockwise',count:32});assert.equal(await c.locator('svg line').count(),32);await c.getByRole('radio',{name:'Radial graphic'}).check();assert.equal((await c.evaluate(e=>e.value)).pattern,'radial')
+ await c.getByRole('radio',{name:'Clockwise fan',exact:true}).check();await c.getByRole('combobox',{name:'Graphic line count'}).selectOption('32');assert.deepEqual(await c.evaluate(e=>e.value),{pattern:'clockwise',count:32});assert.equal(await c.locator('svg line').count(),32);await c.getByRole('radio',{name:'Radial graphic'}).check();assert.equal((await c.evaluate(e=>e.value)).pattern,'radial')
  },
  'rim-depth-comparison':async(p,c)=>{
  assert.equal(await c.locator('output').textContent(),'B greater by 20 mm');await c.getByRole('button',{name:'Swap depths'}).click();assert.deepEqual(await c.evaluate(e=>e.value),{a:45,b:25});assert.equal(await c.locator('output').textContent(),'A greater by 20 mm')
